@@ -1,6 +1,6 @@
-## ManuelBastioniLAB: the free and open source character editor for Blender
+## MB-Lab: the free and open source character editor for Blender
 
-ManuelbastioniLAB is an advanced addon that turns Blender in a powerful laboratory for humanoid characters creation.
+MB-Lab is an advanced addon that turns Blender in a powerful laboratory for humanoid characters creation.
 100% Open Source and Free
 
 The lab is based on the 18 years experience gained during the realization of various 3d graphics projects and collects algorithms, prototypes and python scripts developed by Manuel Bastioni and donated to the world under Open Source license.
