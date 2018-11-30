@@ -1,3 +1,8 @@
+# MB-Lab 1.7.0
+
+This update is to be in-line with what Manuel was trying to do before the project shut down. This includes better texture maps, possible UV map redo, skin shader improvements, model improvements to teeth, body, eyes, hands etc.
+
+
 # Blender 2.80 Development
 
 Currently the addon is only compatible with Blender 2.79
