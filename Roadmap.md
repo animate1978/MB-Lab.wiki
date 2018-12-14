@@ -7,11 +7,15 @@ This update is to be in-line with what Manuel was trying to do before the projec
 
 * There are now 3 layers of Sub Surface Scattering, each with their own unique settings. While this may simulate real world skin, it takes longer to render.
 * A freckle generator was built, however it is a basic implementation and puts freckles on areas of skin that normally do not have such features in real world.
-* New bump map was created for pores and skin cells.
+* New bump map was created for pores and skin cells. Basic implementation as it too covers entire surface including areas that normally don't, such as lips and fingernails.
 
 **MB-Lab 1.6.5**
 
 The shader network built for 1.6.1 is being redesigned with the Principled BSDF in mind, using more texture maps than previous versions. This will require some code changes as well, since the code loads the assets from "humanoid.blend" dynamically. The new shader network renders much faster and still retains most functionality from original.
+
+### Code changes
+
+Not much was changed in the code on MB-Lab aside from changes in button labels
 
 
 # Blender 2.80 Development
