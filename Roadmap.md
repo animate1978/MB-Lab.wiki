@@ -15,7 +15,7 @@ The shader network built for 1.6.1 is being redesigned with the Principled BSDF 
 
 ### Code changes
 
-Not much was changed in the code on MB-Lab aside from changes in button labels
+Needed to add additional code to load the new texture maps into the correct Image Texture node.
 
 
 # Blender 2.80 Development
