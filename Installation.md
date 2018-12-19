@@ -23,4 +23,4 @@ In Blender, open the user preferences window, choosing File → User Preferences
 
 In the addons tab, look for Characters → MB-Lab
 
-Click on "Remove" button, as illustrated below.
+Click on "Remove" button
