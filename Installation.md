@@ -25,4 +25,4 @@ In the addons tab, look for Characters → MB-Lab
 
 Click on "Remove" button
 
-It is VERY important to not have multiple copies of ManuelBastioniLAB or MB-Lab, there will be conflicts! Remove the old version first, then install from file the new version.
+**It is VERY important to not have multiple copies of ManuelBastioniLAB or MB-Lab, there will be conflicts! Remove the old version first, then install from file the new version.**
