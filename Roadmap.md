@@ -18,6 +18,8 @@ The shader network built for 1.6.1 is being redesigned with the Principled BSDF 
 Needed to add additional code to load the new texture maps into the correct Image Texture node.
 
 
+***
+
 # Blender 2.80 Development
 
 Currently the addon is only compatible with **Blender 2.79**
