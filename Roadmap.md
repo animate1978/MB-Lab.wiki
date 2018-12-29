@@ -3,30 +3,10 @@
 ### Blender 2.80 Port
 
 This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', the code was then merged with the master branch late in the night.
-
-
-### Skin Shader Improvements
-**MB-Lab 1.6.2 to 1.6.4**
-
-* There are now 3 layers of Sub Surface Scattering, each with their own unique settings. While this may simulate real world skin, it takes longer to render.
-* A freckle generator was built, however it is a basic implementation and puts freckles on areas of skin that normally do not have such features in real world.
-* New bump map was created for pores and skin cells. Basic implementation as it too covers entire surface including areas that normally don't, such as lips and fingernails.
-
-**MB-Lab 1.6.5**
-
-The shader network built for 1.6.1 is being redesigned with the Principled BSDF in mind, using more texture maps than previous versions. This will require some code changes as well, since the code loads the assets from "humanoid.blend" dynamically. The new shader network renders much faster and still retains most functionality from original.
-
-### Code changes
-
-Needed to add additional code to load the new texture maps into the correct Image Texture node.
-
-
 ***
-
-
 ## PYTHON DEVELOPERS NEEDED
 
-This repo is meant to be a starting point to continue work on the Manuel BastioniLAB (www.manuelbastioni.com) so more contributors are needed for this to be developed for Blender 2.80
+This repo is meant to be a starting point to continue work on the Manuel BastioniLAB (www.manuelbastioni.com) so more contributors are needed for this to be developed further for Blender 2.80 and beyond.
 
 As suggested on Blenderartist.org
 
