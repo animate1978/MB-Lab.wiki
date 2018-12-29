@@ -1,6 +1,9 @@
 # MB-Lab 1.7.0
 
-This update is to be in-line with what Manuel was trying to do before the project shut down. This includes better texture maps, possible UV map redo, skin shader improvements, model improvements to teeth, body, eyes, hands etc. The lead up to 1.7.0 will be smaller updates from 1.6.2 to 1.6.9.
+### Blender 2.80 Port
+
+This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', the code was then merged with the master branch late in the night.
+
 
 ### Skin Shader Improvements
 **MB-Lab 1.6.2 to 1.6.4**
@@ -20,9 +23,6 @@ Needed to add additional code to load the new texture maps into the correct Imag
 
 ***
 
-# Blender 2.80 Development
-
-Currently the addon is only compatible with **Blender 2.79**
 
 ## PYTHON DEVELOPERS NEEDED
 
