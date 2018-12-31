@@ -25,13 +25,13 @@ This repo is meant to be a starting point to continue work on the Manuel Bastion
 
 As suggested on Blenderartist.org
 
-Structure 1: Dedicated team.
+**Structure 1: Dedicated team.**
 Exactly what it sounds like. You have a small team of skilled contributors who are in charge of the development of the addon. Community involvement in Master is limited to bug reports and feature requests.
 
-Structure 2: Community-managed.
+**Structure 2: Community-managed.**
 Primary development is left to the community as a whole, and simply managed by a dedicated team. Things tend to get messy pretty fast this way, but it might be okay for some of the ‘simpler’ things (such as shaders).
 
-Structure 3: Hybrid.
+**Structure 3: Hybrid.**
 Primary development is left to a dedicated team, but the community is still very involved with Master. The team selects, improve on and implements some community modifications. Of course, the team also does so with their own ideas.
 
 By department/task, I think it might break down by:
