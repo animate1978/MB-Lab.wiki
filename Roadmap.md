@@ -4,6 +4,21 @@
 
 This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', the code was then merged with the master branch late in the night.
 ***
+# MB-Lab 1.7.x Feature Ideas
+
+* Hair system based on polygons, or baked from particle hair (https://www.blendswap.com/blends/view/48987)
+* Scale models for real time engines that differ in scaling (Unreal, Unity, Blender)
+* Conversion to Rigify rig via https://github.com/danielenger/Meta-Rig-for-MLAB (once it gets written for Blender 2.80)
+* Animation presets for real time engines?
+* JSON data restructure in talks
+* Bake Principled BSDF inputs to texture maps so skin editor changes can be finalized (https://github.com/danielenger/Principled-Baker)
+
+# Known Issues in Blender 2.80
+
+https://github.com/animate1978/MB-Lab/issues/20#issue-394876855
+
+***
+
 ## PYTHON DEVELOPERS NEEDED
 
 This repo is meant to be a starting point to continue work on the Manuel BastioniLAB (www.manuelbastioni.com) so more contributors are needed for this to be developed further for Blender 2.80 and beyond.
