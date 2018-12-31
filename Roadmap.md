@@ -10,7 +10,7 @@ This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', t
 * Scale models for real time engines that differ in scaling (Unreal, Unity, Blender)
 * Conversion to Rigify rig via https://github.com/danielenger/Meta-Rig-for-MLAB (once it gets written for Blender 2.80)
 * Animation presets for real time engines?
-* JSON data restructure in talks
+* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
 * Bake Principled BSDF inputs to texture maps so skin editor changes can be finalized (https://github.com/danielenger/Principled-Baker)
 
 # Known Issues in Blender 2.80
