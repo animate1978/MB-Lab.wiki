@@ -6,7 +6,7 @@ Python coders that can help add new features and do bug fixes
 
 # Modeling
 
-This covers all kinds of projects, from the human base models to clothing and hair
+This covers all kinds of projects, from the human base models and rigging to clothing and hair
 
 # Animation
 
