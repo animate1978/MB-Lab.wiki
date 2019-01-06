@@ -12,6 +12,7 @@ This covers all kinds of projects, from the human base models and rigging and ha
 
 There is the ability to save and load BVH animations, so we should make use of this
 
-# Hair
+# Hair and clothing
 
-Hair modeling and animation systems
+MakeHuman assets are licensed as Creative Commons Zero, so it's possible to use these for MB-Lab
+
