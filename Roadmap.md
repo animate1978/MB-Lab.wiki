@@ -7,7 +7,7 @@ This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', t
 # MB-Lab 1.7.x Feature Ideas
 
 * Hair system based on polygons, or baked from particle hair (https://www.blendswap.com/blends/view/48987)
-* Scale models for real time engines that differ in scaling (Unreal, Unity, Blender)
+* FBX Bundle for Unreal and Unity export via : http://renderhjs.net/fbxbundle/
 * Conversion to Rigify rig via https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab 
 * Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
 * JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
