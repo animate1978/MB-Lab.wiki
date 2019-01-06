@@ -1,5 +1,7 @@
 The original ManuelBastioniLAB was a solo project under the sole development of Manuel Bastioni. MB-Lab is intended to be a community project where you can contribute code, models, animations, poses etc...
 
+Since this is on Github, simply make a fork and make some changes or additions.
+
 # Code
 
 Python coders that can help add new features and do bug fixes
