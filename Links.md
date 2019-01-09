@@ -7,6 +7,8 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * https://www.youtube.com/watch?v=qoSX6-7VKs0
 * https://www.youtube.com/watch?v=F9oh3SD4uZA
 * https://www.youtube.com/watch?v=zJndC1lmx_8
+* https://www.youtube.com/watch?v=tqXJKvrsrzk
+
 
 ### Clothing
 
@@ -22,6 +24,19 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * https://www.youtube.com/watch?v=nv1jdB_vLVE
 * https://www.youtube.com/watch?v=M2NNlkroTNY
 
+### Unity related
+
+* https://www.youtube.com/playlist?list=PL95wMwybFOWC-4_QctOwCz_l_g2CYne_L
+* https://www.youtube.com/watch?v=btPqiMiOIT8
+
+### Demos
+
+* https://www.youtube.com/watch?v=KqiU1Jj2g4Y
+* https://www.youtube.com/watch?v=ImB3it_26bc
+* https://www.youtube.com/watch?v=owJdh0cSn6A
+* https://www.youtube.com/watch?v=gp-6Gu9x89Q
+
 # Websites
 
-http://manuelbastionilab.wikia.com/wiki/ManuelbastioniLAB_Wiki
+* http://manuelbastionilab.wikia.com/wiki/ManuelbastioniLAB_Wiki
+* http://www.albertodetena.com/?p=346
