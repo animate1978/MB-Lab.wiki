@@ -22,3 +22,6 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * https://www.youtube.com/watch?v=nv1jdB_vLVE
 * https://www.youtube.com/watch?v=M2NNlkroTNY
 
+# Websites
+
+http://manuelbastionilab.wikia.com/wiki/ManuelbastioniLAB_Wiki
