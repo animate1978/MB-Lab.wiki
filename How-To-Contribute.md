@@ -8,11 +8,11 @@ Python coders that can help add new features and do bug fixes
 
 # Modeling
 
-This covers all kinds of projects, from the human base models and rigging and hair
+This covers all kinds of projects, from the human base models to rigging, clothes and hair. _**It is strongly encouraged to NOT change the base models UNLESS you know EXACTLY what you are doing.**_ MB-Lab's code, the model geometry and JSON files are intricately connected to each other and you WILL get errors if you add or delete geometry. This was learned the hard way...
 
 # Animation
 
-There is the ability to save and load BVH animations, so we should make use of this
+There is the ability to save and load BVH animations, so we should make use of this. This can be highly useful for game engines.
 
 # Hair and clothing
 
