@@ -1,4 +1,4 @@
-Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very few can achieve. There is literally thousands of references to both if you search for them but here I am going to paste links to tutorials, tips, tricks and tools to accompany MB-Lab and it's future.
+Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very few can achieve. There are literally thousands of references to both if you search for them but here I am going to paste links to tutorials, tips, tricks and tools to accompany MB-Lab and it's future.
 
 # Videos
 
