@@ -1,7 +1,7 @@
 ## MB-Lab: the free and open source character editor for Blender
 
 MB-Lab is an advanced addon that turns Blender in a powerful laboratory for humanoid characters creation.
-100% Open Source and Free
+100% Open Source and Free. Based off of ManuelBastioniLAB, MB-Lab is a community updated addon for Blender.
 
 ### NOW BLENDER 2.80 COMPATIBLE!
 
@@ -27,7 +27,7 @@ With few clicks in Blender 3D now you can
 
 ### Not only humans!
 
-* The lab is not only a tool to create photorealistic characters. It can also generate a variety of special characters, like anime, elves and more.
+* The lab is not only a tool to create photo-realistic characters. It can also generate a variety of special characters, like anime, elves and more.
 
 ### Ready for animation
 
@@ -52,6 +52,7 @@ The lab provides a library of preset that covers the most common human phenotype
 ### Advanced shaders and proxy library
 
 * Integrated support to easily load and fit proxy objects from library.
+* Supports Cycles and EEVEE
 * Basic hair for human and anime, with advanced parametric shader.
 
 ### Experimental features
