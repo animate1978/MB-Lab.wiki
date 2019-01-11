@@ -49,15 +49,18 @@ The lab provides a library of preset that covers the most common human phenotype
 * Asian: Central Asian, North Asian, East Asian, South Asian, Central American, North American.
 * Afro: Afromediterranean, Afroasian, Aboriginal, African.
 
-### Advanced shaders and proxy library
+### Advanced shaders
 
-* Integrated support to easily load and fit proxy objects from library.
 * Supports Cycles and EEVEE
 * Basic hair for human and anime, with advanced parametric shader.
 
+### Assets
+
+* Load new clothing and hair onto MB-Lab characters
+* Proxy fitting to automatically fit with one-click clothes to the characters and their poses, without needing of vertgroups, weights or skeleton.
+
 ### Experimental features
 
-* Proxy fitting to automatically fit with one-click clothes to the characters and their poses, without needing of vertgroups, weights or skeleton.
 * Automodelling system to create characters starting from a 3d draft. The user just provides a very rough model of what he has in mind, and the system automatically turns it in a realistic and coherent character.
 * Measure system to create a character just giving the body measures. Currently it supports 33 "classic" dimensions, as used in the most of anthropometric studies and researches.
 
