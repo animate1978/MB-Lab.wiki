@@ -31,6 +31,7 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 ### Demos
 
+* https://www.youtube.com/watch?v=rbXzwCLVj8U&feature=youtu.be
 * https://www.youtube.com/watch?v=KqiU1Jj2g4Y
 * https://www.youtube.com/watch?v=ImB3it_26bc
 * https://www.youtube.com/watch?v=owJdh0cSn6A
