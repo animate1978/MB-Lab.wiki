@@ -10,6 +10,7 @@ KNOWN ISSUES
 * Toe Paste Flip Bug, this one became present post 1.6.1 somehow despite the code being unchanged - https://github.com/animate1978/MB-Lab/issues/29#issue-397368921
 
 The Proxy bug is a serious bug, this will break the armature from the mesh. Do not use at the moment until it is fixed.
+
 The Toe flip bug is ONLY present in the toe bones, not exactly sure even how to fix this right now.
 
 ***
