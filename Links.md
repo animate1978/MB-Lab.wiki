@@ -1,5 +1,10 @@
 Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very few can achieve. There are literally thousands of references to both if you search for them but here I am going to paste links to tutorials, tips, tricks and tools to accompany MB-Lab and it's future.
 
+# GitHub Repositories
+
+* https://github.com/blaisefaint/CMU-Mo-Cap-Pose-Library
+* https://github.com/blaisefaint/MB-Lab_Specific_Assets
+
 # Videos
 
 ### General
