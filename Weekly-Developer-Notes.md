@@ -7,11 +7,11 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 KNOWN ISSUES
 
 * Proxy system broken at the moment - https://github.com/animate1978/MB-Lab/issues/46#issue-398529019
-* Toe Paste Flip Bug, this one became present post 1.6.1 somehow despite the code being unchanged - https://github.com/animate1978/MB-Lab/issues/29#issue-397368921
+* Toe Paste Flip Bug, this one became present post 1.6.1 somehow despite the code being unchanged - https://github.com/animate1978/MB-Lab/issues/29#issue-397368921 _(FIXED)_
 
 The Proxy bug is a serious bug, this will break the armature from the mesh. Do not use at the moment until it is fixed.
 
-The Toe flip bug is ONLY present in the toe bones, not exactly sure even how to fix this right now.
+The Toe flip bug is ONLY present in the toe bones, not exactly sure even how to fix this right now. _(FIXED)_
 
 ***
 
