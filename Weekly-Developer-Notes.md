@@ -3,7 +3,9 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 ### 1/20/2019
 
-* The Proxy Fitting system is still broken, thinking about reverting back to previous versions to fix this issue.
+* The Proxy Fitting system was reverted back to the 1.7.0 version, it works correctly now.
+* AutoModelling is now broken, which also ties into another bug
+* Using the Body Measures system, when clicking on Update Character will result in a bug.
 * The EEVEE Skin shader network has been updated, with a setup similar to the original shader network in ManuelBastioniLAB 1.6.1, it is not an exact duplicate but a close enough approximation.
 * Facial Rig bug fixed.
 
