@@ -1,7 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 ***
-### 1/20/2019
+# 1/22/2019
+
+## BUG FIX
+
+* morphengine.py and humanoid.py restored back to working order. MB-Lab should be stable right now.
+
+
+***
+# 1/20/2019
 
 * The Proxy Fitting system was reverted back to the 1.7.0 version, it works correctly now.
 * AutoModelling is now broken, which also ties into another bug
@@ -12,7 +20,7 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 At this time there are new bugs that have to be looked at, existing bugs that need to resolved and only a new feature in the shader network, it is NOT recommended to update your clone from 1.7.0 until these issues get resolved.
 
 ***
-### 1/12/2019
+# 1/12/2019
 
 KNOWN ISSUES
 
@@ -26,7 +34,7 @@ The Toe flip bug is ONLY present in the toe bones, not exactly sure even how to 
 ***
 
 
-### 1/11/2019
+# 1/11/2019
 
 * A lot of code cleanup happened in the past 24 hours, quite a few optimizations done by user **dvdmgl**, including a complete rework of the logging system. The logging system can be read about here : https://code.blender.org/2016/05/logging-from-python-code-in-blender/
 
