@@ -2,7 +2,7 @@ This is the start of a reference for MB-Lab internals, where each sections is de
 
 # MB-Lab Modules
 
-* _init.py_
+* _ init _.py
 
 This is the core of the addon.
 
