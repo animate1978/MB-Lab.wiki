@@ -10,13 +10,22 @@ This is the core of the addon.
 
 * algorithms.py
 
+Contains various functions for every engine.
+
+
+***
 
 
 * animationengine.py
 
+Retargeting. Identifies Bones. Similar functions (expand). Loads BVH files, saves and loads poses.
 
+
+***
 
 * humanoid.py
+
+
 
 * materialengine.py
 
@@ -46,6 +55,10 @@ Contains the base models, skeleton and shaders for MB-Lab
 * characters_config.json
 
 The base model, textures and JSON data are referenced from this file
+
+Example (Female Caucasian data)
+
+https://github.com/animate1978/MB-Lab/blob/00e91d33012924c2f2276b3a7ab9cd2327cedad1/data/characters_config.json#L61
 
 ***
 * retarget_knowledge.json
