@@ -25,13 +25,14 @@ Retargeting. Identifies Bones. Similar functions (expand). Loads BVH files, save
 
 * humanoid.py
 
-
+***
 
 * materialengine.py
 
 This is where the image textures get loaded and applied to nodes
 
 ***
+
 * morphengine.py
 
 This is where the morphing of the character takes place, also holds the Auto-Modelling function
@@ -40,9 +41,11 @@ This is where the morphing of the character takes place, also holds the Auto-Mod
 
 * proxyengine.py
 
+***
 
 * skeletonengine.py
 
+***
 
 # MB-Lab Data
 
