@@ -6,7 +6,7 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 ## New Repositories and Sites
 
-MB-Lab has not undergone any code changes or updates this week, other than the earlier bug fix (see below). A lot has been focused on getting a test site up, which is "live" at this moment. It is based on GitHub Pages but uses a template from another GitHub repo (unrelated to MB-Lab) as a basis. Have a look!
+MB-Lab has not undergone any code changes or updates this week, other than the earlier bug fix ([see below](https://github.com/animate1978/MB-Lab/wiki/Weekly-Developer-Notes#1222019)). A lot has been focused on getting a test site up, which is "live" at this moment. It is based on GitHub Pages but uses a template from another GitHub repo (unrelated to MB-Lab) as a basis. Have a look!
 
 [https://mb-lab-community.github.io/MB-Lab.github.io/](https://mb-lab-community.github.io/MB-Lab.github.io/)
 
