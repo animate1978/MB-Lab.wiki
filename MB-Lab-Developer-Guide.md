@@ -2,6 +2,9 @@ This is the start of a reference for MB-Lab internals, where each sections is de
 
 # MB-Lab Modules
 
+
+***
+
 ### _ init _.py
 
 This is the core of the addon.
@@ -55,6 +58,10 @@ Loads and applies the skeleton (either FK or IK) to the character
 
 # MB-Lab Data
 
+
+***
+
+
 ### humanoid_library.blend
 
 Contains the base models, skeletons and shaders for MB-Lab
@@ -63,7 +70,7 @@ Contains the base models, skeletons and shaders for MB-Lab
 
 ### characters_config.json
 
-The base model, textures and JSON data are referenced from this file
+The base models, textures and JSON data are referenced from this file
 
 Example (Female Caucasian data)
 
@@ -78,18 +85,39 @@ Retargetting data
 ***
 
 ### anthropometry
+
 ### assets
+Contain the demo hair asset files plus texture maps
+
 ### bboxes
+(?) Bounding Box?
+
 ### expressions_comb
+
 ### expressions_morphs
+
 ### joints
+
 ### measures
+
 ### morphs
+
 ### pgroups
+
 ### phenotypes
+Morphs for each base model that change the character based on geographic location
+
 ### poses
+Pose JSON files for each base model
+
 ### presets
+Morphs to describe different body types
+
 ### textures
+The texture maps for MB-Lab
+
 ### transformations
+
 ### vertices
+
 ### vgroups
