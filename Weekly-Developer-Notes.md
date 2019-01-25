@@ -1,6 +1,25 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 ***
+
+# 1/25/2019
+
+## New Repositories and Sites
+
+MB-Lab has not undergone any code changes or updates this week, other than the earlier bug fix (see below). A lot has been focused on getting a test site up, which is "live" at this moment. It is based on GitHub Pages but uses a template from another GitHub repo (unrelated to MB-Lab) as a basis. Have a look!
+
+[https://mb-lab-community.github.io/MB-Lab.github.io/](https://mb-lab-community.github.io/MB-Lab.github.io/)
+
+The User Guide NEEDS work, it is currently empty but will be worked on very soon.
+
+Also a demo asset repository has been created so that users can play around with clothing assets that were added into the early release of MB-Lab 1.7.1 (and then removed because of file sizes), now they are here
+
+[Demo Assets](https://github.com/animate1978/MB-Lab-DemoAssets)
+
+Now that some work has gone into an online presence it's time to shift gears and focus on MB-Lab itself again.
+
+***
+
 # 1/22/2019
 
 ## BUG FIX
