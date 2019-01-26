@@ -5,6 +5,8 @@ MB-Lab is an advanced addon that turns Blender in a powerful laboratory for huma
 
 ### NOW BLENDER 2.80 COMPATIBLE!
 
+![Blender280_logo](https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/img/features/splash_2_80_sm.png)
+
 The lab is based on the 18 years experience gained during the realization of various 3d graphics projects and collects algorithms, prototypes and python scripts developed by Manuel Bastioni and donated to the world under Open Source license.
 
 ### Max usability
