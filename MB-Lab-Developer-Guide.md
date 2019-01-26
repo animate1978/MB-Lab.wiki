@@ -8,6 +8,8 @@ This is the start of a reference for MB-Lab internals, where each sections is de
 ### _ init _.py
 
 This is the core of the addon.
+- UI Elements
+
 
 ***
 
@@ -21,7 +23,12 @@ Contains various functions for every engine.
 
 ### animationengine.py
 
-Retargeting. Identifies Bones. Similar functions (expand). Loads BVH files, saves and loads poses.
+Handles the animation import and assigning to skeleton...
+
+- Retargeting
+- Identifies Bones
+- Similar functions (expand)
+- Loads BVH files, saves and loads poses.
 
 
 ***
