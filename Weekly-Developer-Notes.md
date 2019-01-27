@@ -12,10 +12,6 @@ MB-Lab has not undergone any code changes or updates this week, other than the e
 
 The User Guide NEEDS work, it is currently empty but will be worked on very soon.
 
-Also a demo asset repository has been created so that users can play around with clothing assets that were added into the early release of MB-Lab 1.7.1 (and then removed because of file sizes), now they are here
-
-[Demo Assets](https://github.com/animate1978/MB-Lab-DemoAssets)
-
 Now that some work has gone into an online presence it's time to shift gears and focus on MB-Lab itself again.
 
 ***
