@@ -114,14 +114,22 @@ Contain the demo hair asset files plus texture maps
 ### phenotypes
 Morphs for each base model that change the character based on geographic location
 
+Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/phenotypes/f_ca01_ptypes/euroartic.json
+
 ### poses
 Pose JSON files for each base model
+
+Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/poses/female_poses/glamour02.json
 
 ### presets
 Morphs to describe different body types
 
+Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/presets/human_female_base/type_common01.json
+
 ### textures
 The texture maps for MB-Lab
+
+Example https://github.com/animate1978/MB-Lab/blob/master/data/textures/human_female_diffuse.png
 
 ### transformations
 
