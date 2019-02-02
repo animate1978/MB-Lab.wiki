@@ -8,6 +8,7 @@ This is the start of a reference for MB-Lab internals, where each sections is de
 ### _ init _.py
 
 This is the core of the addon.
+- Function calls
 - UI Elements
 
 
@@ -16,6 +17,8 @@ This is the core of the addon.
 ### algorithms.py
 
 Contains various functions for every engine.
+
+Example - https://github.com/animate1978/MB-Lab/blob/3994f37e33699bd0d082a4f9f076724e4f0d40ba/algorithms.py#L1332
 
 
 ***
@@ -79,9 +82,7 @@ Contains the base models, skeletons and shaders for MB-Lab
 
 The base models, textures and JSON data are referenced from this file
 
-Example (Female Caucasian data)
-
-https://github.com/animate1978/MB-Lab/blob/00e91d33012924c2f2276b3a7ab9cd2327cedad1/data/characters_config.json#L61
+Example [Female Caucasion data entry](https://github.com/animate1978/MB-Lab/blob/00e91d33012924c2f2276b3a7ab9cd2327cedad1/data/characters_config.json#L61)
 
 ***
 
@@ -93,13 +94,18 @@ Retargetting data
 
 ### anthropometry
 
+Contains measurement data for male and female base models
+
 ### assets
-Contain the demo hair asset files plus texture maps
+
+Contains the demo asset files, as well as associated texture maps.
 
 ### bboxes
 (?) Bounding Box?
 
 ### expressions_comb
+
+[excited01.json](https://github.com/animate1978/MB-Lab/blob/master/data/expressions_comb/human_expressions/excited01.json)
 
 ### expressions_morphs
 
@@ -107,29 +113,33 @@ Contain the demo hair asset files plus texture maps
 
 ### measures
 
+https://github.com/animate1978/MB-Lab/blob/master/data/measures/human_female_measures.json
+
 ### morphs
 
 ### pgroups
 
 ### phenotypes
+
 Morphs for each base model that change the character based on geographic location
 
-Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/phenotypes/f_ca01_ptypes/euroartic.json
+Example [euroartic.json](https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/phenotypes/f_ca01_ptypes/euroartic.json)
 
 ### poses
+
 Pose JSON files for each base model
 
-Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/poses/female_poses/glamour02.json
+Example [glamour02.json](https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/poses/female_poses/glamour02.json)
 
 ### presets
 Morphs to describe different body types
 
-Example https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/presets/human_female_base/type_common01.json
+Example [type_common01.json](https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/presets/human_female_base/type_common01.json)
 
 ### textures
 The texture maps for MB-Lab
 
-Example https://github.com/animate1978/MB-Lab/blob/master/data/textures/human_female_diffuse.png
+Example [human_female_diffuse.png](https://github.com/animate1978/MB-Lab/blob/master/data/textures/human_female_diffuse.png)
 
 ### transformations
 
