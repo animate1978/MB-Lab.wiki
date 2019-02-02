@@ -1,4 +1,16 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
+***
+
+# 2/2/2019
+
+## Documentation WIP
+
+Since Manuel had taken his website down, the tutorials and manual to use the addon are now gone. So work has gone into developing a new manual that is being hosted at Readthedocs.org. Currently the docs are being held in the Development branch of MB-Lab until it is mostly complete, it is being written in [Sphinx](https://www.sphinx-doc.org/en/master/index.html) so it is a whole new syntax to learn but so far looks good. If you want to take a look just be warned that it is still a WIP and many sections are currently being written but not committed to repository yet and sections already written may be changed in future updates.
+
+https://mb-lab.readthedocs.io/en/development/index.html
+
+As of this week there has been little in code development, more work into documentation.
+
 
 ***
 
