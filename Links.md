@@ -19,9 +19,9 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 ### Clothing
 
-* https://www.youtube.com/watch?v=KC4muPx0ggE
-* https://www.youtube.com/watch?v=qg8SOKLS5QI
-* https://www.youtube.com/watch?v=DRN9uqMxIXg
+* How To Make And Texture Clothes For The Manuel Bastioni add on in Blender 2.79 - https://www.youtube.com/watch?v=KC4muPx0ggE
+* Blender 3d Tutorial - How to Attach ManuelBastioni Clothes Method 1 by VscorpianC - https://www.youtube.com/watch?v=qg8SOKLS5QI
+* Using the Manuel Bastioni Lab Blender Addon Proxy Tools for Clothes - https://www.youtube.com/watch?v=DRN9uqMxIXg
 
 
 ### Unreal Engine 4 related
