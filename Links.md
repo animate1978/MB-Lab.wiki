@@ -11,10 +11,10 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 ### General
 
-* https://www.youtube.com/watch?v=qoSX6-7VKs0
-* https://www.youtube.com/watch?v=F9oh3SD4uZA
-* https://www.youtube.com/watch?v=zJndC1lmx_8
-* https://www.youtube.com/watch?v=tqXJKvrsrzk
+* How To Use Manuel Bastioni Lab with Blender - https://www.youtube.com/watch?v=qoSX6-7VKs0
+* Blender Manuel Bastioni Lab Character Creation Tutorial - https://www.youtube.com/watch?v=F9oh3SD4uZA
+* Character Rigging Using Blender With The Manuel Bastioni Lab Add-On - https://www.youtube.com/watch?v=zJndC1lmx_8
+* 25 minute anime character creation in Blender with Manuel Bastioni Lab Example - https://www.youtube.com/watch?v=tqXJKvrsrzk
 
 
 ### Clothing
