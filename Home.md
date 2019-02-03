@@ -21,7 +21,7 @@ With few clicks in Blender 3D now you can
 * assign expression.
 * choose the pose.
 
-![](https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/img/features/female_hdri_01_sm.png)
+![](https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/images/female_hdri_01.png)
 
 ### 100% parametric
 
