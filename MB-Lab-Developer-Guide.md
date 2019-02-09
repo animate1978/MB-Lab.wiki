@@ -74,9 +74,48 @@ Loads and applies the skeleton (either FK or IK) to the character
 
 ### humanoid_library.blend
 
-Contains the base models, skeletons and shaders for MB-Lab
+Contains the following
 
-***
+**Mesh**
+
+* MBLab_human_female
+* MBLab_human_male
+* MBLab_anime_female
+* MBLab_anime_male
+
+**Armatures**
+
+* MBLab_skeleton_base_fk
+* MBLab_skeleton_base_ik
+* MBLab_skeleton_muscle_fk
+* MBLab_skeleton_muscle_ik
+
+**Shaders**
+
+Realistic Shaders
+
+* MBlab_pupil
+* MBlab_human_teeth
+* MBlab_fur
+* MBlab_generic
+* MBlab_human_eyes
+* MBlab_cornea
+* MBlab_human_skin
+
+Cell Shaders
+
+* MBlab_toon_black
+* MBlab_generic
+* MBlab_anime_skin
+* MBlab_anime_eyes
+
+FaceRig
+
+* Face_Rig_widgets
+* Phenome_rig
+* MBLab_skeleton_face_rig
+
+**_WARNING! Editing humanoid_library.blend can cause irreversible damage! Do not edit unless you know exactly what you are doing!_**
 
 ### characters_config.json
 
@@ -110,6 +149,8 @@ Contains the demo asset files, as well as associated texture maps.
 ### expressions_morphs
 
 ### joints
+
+Contains some kind of data related to joints between bones of the armature, is called by skeletonengine.py
 
 ### measures
 
