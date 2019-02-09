@@ -109,7 +109,7 @@ Cell Shaders
 * MBlab_anime_skin
 * MBlab_anime_eyes
 
-FaceRig
+**FaceRig**
 
 * Face_Rig_widgets
 * Phenome_rig
