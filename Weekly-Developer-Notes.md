@@ -1,6 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 2/9/2019
+
+Not much has been changed in the past week, only the development docs of MB-Lab were finally put into master, though it is still a WIP the basis is there.
+
+More has been done on the research end of MB-Lab, specifically what is in the JSON files? Some of it is human readable, as in that it makes sense what the data is for and can be modified with expected (somewhat) results. The other data that does NOT make sense to us humans but is perfectly readable by algorithms, THAT is the data that needs to be reverse engineered. However research into this is slow so don't expect instant results. Right now it is more of taking notes locally, might make use of the #TODO in the code of MB-Lab, just so that things make sense. There is not much in the terms of comments in the code, which makes decoding the JSON files that much harder. One tool I have come to love is [Stanis Python Editor](https://pythonide.blogspot.com/), invaluable for this project in my workflow. Has not been actively developed in a few years but still available on [Sourceforge](https://sourceforge.net/projects/spe/).
+
+The armature of MB-Lab is also being researched to being changed in the near future. The research part is what is called, what data needs to be entered and or changed, actually make the change to the armature and then hope that it all runs smooth, fingers crossed. For this reason a new branch might appear in the repository just so that nothing gets broken like it has in the past.
+
+Was also informed that the terminology in the shaders is wrong, plus the roughness map is not correct (which I really knew I just have yet to fix), so expect a texture and shader update in the Development branch sometime in the next week or so.
+
+***
+
 # 2/2/2019
 
 ## Documentation WIP
