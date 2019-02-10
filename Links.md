@@ -27,23 +27,24 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 ### Unreal Engine 4 related
 
-* https://www.youtube.com/watch?v=6o8WayolXy8
-* https://www.youtube.com/watch?v=F0MBgWC-Sr0
-* https://www.youtube.com/watch?v=nv1jdB_vLVE
-* https://www.youtube.com/watch?v=M2NNlkroTNY
+* Unreal Engine 4 - Manuel Bastioni Lab Character Creation #3 - https://www.youtube.com/watch?v=6o8WayolXy8
+* Unreal Engine 4 - Manuel Bastioni 1.5 to Unreal Engine 4 #4 - https://www.youtube.com/watch?v=F0MBgWC-Sr0
+* Unreal Engine 4 - ManuelbastioniLAB 1.6 - https://www.youtube.com/watch?v=nv1jdB_vLVE
+* Blender UE4 Character ManuelLab - https://www.youtube.com/watch?v=M2NNlkroTNY
 
 ### Unity related
 
-* https://www.youtube.com/playlist?list=PL95wMwybFOWC-4_QctOwCz_l_g2CYne_L
-* https://www.youtube.com/watch?v=btPqiMiOIT8
+* ManuelBastioniLab to Unity Series - https://www.youtube.com/playlist?list=PL95wMwybFOWC-4_QctOwCz_l_g2CYne_L
+* Part 1: Game character tutorial using Blender, Marvelous Deisgner, Unity and Playmaker - https://www.youtube.com/watch?v=btPqiMiOIT8
 
 ### Demos
 
-* https://www.youtube.com/watch?v=rbXzwCLVj8U&feature=youtu.be
-* https://www.youtube.com/watch?v=KqiU1Jj2g4Y
-* https://www.youtube.com/watch?v=ImB3it_26bc
-* https://www.youtube.com/watch?v=owJdh0cSn6A
-* https://www.youtube.com/watch?v=gp-6Gu9x89Q
+* MB-Lab Pose Library Test Reference Video - https://www.youtube.com/watch?v=rbXzwCLVj8U&feature=youtu.be
+* Overview of Characters Manuel Bastioni Lab ver 1.5 - https://www.youtube.com/watch?v=KqiU1Jj2g4Y
+* FACSvatar v0.2.3 Manuel Bastioni smoothed facial expressions and head movement - https://www.youtube.com/watch?v=ImB3it_26bc
+* X-Muscle System with ManuelBastioni Lab Blender - https://www.youtube.com/watch?v=owJdh0cSn6A
+* Female Anime Expressions - https://www.youtube.com/watch?v=gp-6Gu9x89Q
+* Face Rig Demo - https://www.youtube.com/watch?v=OYIDyZkFAt0
 
 # Websites
 
