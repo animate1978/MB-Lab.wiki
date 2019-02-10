@@ -195,6 +195,6 @@ Contains vertice info?
 
 ### vgroups
 
-Contains some kind of data
+Contains vertice group data
 
 * Example - [Human Female Base VGroups](https://github.com/animate1978/MB-Lab/blob/master/data/vgroups/human_female_vgroups_base.json)
