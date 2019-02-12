@@ -1,28 +1,21 @@
-# MB-Lab 1.7.0
-
-### Blender 2.80 Port
-
-This is a surprise update due to the Blender 2.80 porting done by 'amirpavlo', the code was then merged with the master branch late in the night.
-
-***
-
 # Reverse Engineering 
 
 This is a project that NEEDS to be reverse engineered in order for the group to continue development on base models and the associated data. It is quite a complex addon, using several scripts that call upon each other for this function or that. The JSON data is what needs to be decoded, as it contains the information that is key to developing new base models.
 
 ***
-# MB-Lab 1.7.x Feature Ideas
+
+# Features / Ideas
+
+* Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
+* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
+
+***
+# MB-Lab 1.7.x Compliment Addons
 
 * Hair system based on polygons, or baked from particle hair (https://www.blendswap.com/blends/view/48987)
 * FBX Bundle for Unreal and Unity export via : http://renderhjs.net/fbxbundle/ (NOT 2.80 compatible yet)
 * Conversion to Rigify rig via https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab 
-* Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
-* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
 * Bake Principled BSDF inputs to texture maps so skin editor changes can be finalized (https://github.com/danielenger/Principled-Baker)
-
-# Known Issues in Blender 2.80
-
-https://github.com/animate1978/MB-Lab/issues/20#issue-394876855
 
 ***
 
