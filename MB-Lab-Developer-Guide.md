@@ -164,6 +164,8 @@ Contains measurement data
 
 ### pgroups
 
+Polygon Indices?
+
 ### phenotypes
 
 Morphs for each base model that change the character based on geographic location
@@ -198,3 +200,5 @@ Contains vertice info?
 Contains vertice group data
 
 * Example - [Human Female Base VGroups](https://github.com/animate1978/MB-Lab/blob/master/data/vgroups/human_female_vgroups_base.json)
+
+* Data seems to be [Polygon Indice, Weight Value]
