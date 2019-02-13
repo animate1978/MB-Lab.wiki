@@ -9,3 +9,11 @@ https://www.youtube.com/watch?v=GOJ2-y3Ke1o
 https://github.com/slepyhed/Armature-Copy
 
 ***
+
+Vertex Group Editing script, inspiration but is used for same purpose
+
+https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/vertex_utils.py
+
+Shape Key Creation
+
+https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/shape_key_utils.py
