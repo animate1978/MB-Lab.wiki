@@ -1,6 +1,28 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 2/16/2019
+
+A number of changes happened over the past week.
+
+First the term "Diffuse" has been replaced with "Albedo", this was brought to our attention that the "modern" terminology was not correct. Diffuse refers to a shading method, where as Albedo is a fancy name for Color Map. However it does make sense and even though the Diffuse map for MB-Lab was not shaded, I went and processed it anyway just to make sure. I followed a process from here : https://www.cgdirector.com/albedo-map/
+
+This change in terms also caused a bug that failed to finalize a character when trying to export all the image maps, it was calling for the Eyes Diffuse map still but that too was changed. This has been fixed as of today.
+
+Next the Roughness Map was changed, from what really was a glossy map to a more accurate version. This map also is smaller in file size so that is a nice bonus.
+
+Talk in the discord server this week revolved around the hair issue. The project really wants to include this or these, as an option after finalization. But what method is going to be the method? Particle hair cannot be exported directly to any other rendering engine out there (it's not just a Blender thing either), so using particle hair outside of Blender is not an option and there is no plans by the Blender developers to ever do so. So this leaves faking the hair using polygons.
+
+Some ideas include - 
+
+* Hair cards (cards, strips, strands etc...)
+* Polygon meshes with armatures
+* Polygon meshes turned into cloth sims
+
+Each has it's own pros and cons, not going to go into depth here but each will be explored in some way and tested. There is no concrete plan right now to incorporate a hair system just yet until there is something that doesn't look just awful.
+
+***
+
 # 2/9/2019
 
 Not much has been changed in the past week, only the development docs of MB-Lab were finally put into master, though it is still a WIP the basis is there.
