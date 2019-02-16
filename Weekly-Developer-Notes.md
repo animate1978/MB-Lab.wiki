@@ -11,7 +11,7 @@ This change in terms also caused a bug that failed to finalize a character when 
 
 Next the Roughness Map was changed, from what really was a glossy map to a more accurate version. This map also is smaller in file size so that is a nice bonus.
 
-Talk in the discord server this week revolved around the hair issue. The project really wants to include this or these, as an option after finalization. But what method is going to be the method? Particle hair cannot be exported directly to any other rendering engine out there (it's not just a Blender thing either), so using particle hair outside of Blender is not an option and there is no plans by the Blender developers to ever do so. So this leaves faking the hair using polygons.
+Talk in the discord server this week revolved around the hair issue. The project really wants to include this or these, as an option after finalization. But what is going to be the method? Particle hair cannot be exported directly to any other rendering engine out there (it's not just a Blender thing either), so using particle hair outside of Blender is not an option and there is no plans by the Blender developers to ever do so. So this leaves faking the hair using polygons.
 
 Some ideas include - 
 
