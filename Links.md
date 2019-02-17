@@ -23,6 +23,7 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * Blender 3d Tutorial - How to Attach ManuelBastioni Clothes Method 1 by VscorpianC - https://www.youtube.com/watch?v=qg8SOKLS5QI
 * Using the Manuel Bastioni Lab Blender Addon Proxy Tools for Clothes - https://www.youtube.com/watch?v=DRN9uqMxIXg
 * Manuel Bastioni Lab Clothing Assets For Blender 2.8 Beta (Part I Quick How-to) - https://www.youtube.com/watch?v=2fN634AsvEo
+* Copy Weights in any pose - https://www.youtube.com/watch?v=49rajmR-Yhk&feature=youtu.be
 
 
 ### Unreal Engine 4 related
