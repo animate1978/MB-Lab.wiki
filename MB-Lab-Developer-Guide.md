@@ -117,6 +117,8 @@ Cell Shaders
 
 **_WARNING! Editing humanoid_library.blend can cause irreversible damage! Do not edit unless you know exactly what you are doing!_**
 
+***
+
 ### characters_config.json
 
 The base models, textures and JSON data are referenced from this file
