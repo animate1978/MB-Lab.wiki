@@ -17,3 +17,9 @@ https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/vert
 Shape Key Creation
 
 https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/shape_key_utils.py
+
+***
+
+https://docs.blender.org/api/blender_python_api_current/bmesh.ops.html
+https://blender.stackexchange.com/questions/36577/how-are-vertex-indices-determined
+https://blender.stackexchange.com/questions/3637/get-indices-of-vertices-of-triangulated-faces-in-python
