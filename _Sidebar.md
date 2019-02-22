@@ -6,6 +6,7 @@
 Development
 
   - [Developer Guide](https://github.com/animate1978/MB-Lab/wiki/MB-Lab-Developer-Guide)
+  - [MB-Lab Internals](https://github.com/animate1978/MB-Lab/wiki/MB-Lab-Internals)
   - [RoadMap](https://github.com/animate1978/MB-Lab/wiki/Roadmap)
   - [Weekly Developer Notes](https://github.com/animate1978/MB-Lab/wiki/Weekly-Developer-Notes)
   - [Contributing](https://github.com/animate1978/MB-Lab/wiki/How-To-Contribute)
