@@ -1,5 +1,12 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 2/23/2019
+
+* Only minor edits have been done in the Dev branch of MB-Lab, we removed the last of the old logging code (which in cases would cause minor errors in Blender). This will be committed to the master branch next week.
+* More time has been spent on researching how Manuel built the JSON files and that progress has been slow. We really need someone skilled in Python code to help us out.
+* Initial implementation for [Auto-Updater from CGCookie](https://github.com/CGCookie/blender-addon-updater) has been started but has not been committed, it does not function yet.
+
+***
 
 # 2/16/2019
 
