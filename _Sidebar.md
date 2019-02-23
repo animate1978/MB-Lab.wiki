@@ -1,5 +1,6 @@
 [HOME](https://github.com/animate1978/MB-Lab/wiki)
   - [Install MB-Lab](https://github.com/animate1978/MB-Lab/wiki/Installation)
+  - [Documentation](https://github.com/animate1978/MB-Lab/wiki/Documentation)
   - [Character Model Licensing](https://github.com/animate1978/MB-Lab/wiki/Asset-Licensing)
   - [Links](https://github.com/animate1978/MB-Lab/wiki/Links)
 
