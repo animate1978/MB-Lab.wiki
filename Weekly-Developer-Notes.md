@@ -1,5 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 3/2/2019
+
+This day brings the release of MB-Lab 1.7.3, which is not a BIG release but an important one because it adds the inclusion of the Auto-Updater code by CGCookie, which had been worked on for the past week. This addition makes it possible to update your copy of MB-Lab to the most recent version. This also allows the user to make backups and restore older versions just in case we mess up and release a buggy version of MB-Lab (it has happened in the past).
+
+After the merge from Dev into master, the addon was then tested to make sure that it does in fact work as expected and so far tests have good.
+
+_**It would be wise to update your clone**_
+
+***
+
 # 2/23/2019
 
 * Only minor edits have been done in the Dev branch of MB-Lab, we removed the last of the old logging code (which in cases would cause minor errors in Blender). This will be committed to the master branch next week.
