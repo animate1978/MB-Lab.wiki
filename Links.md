@@ -32,6 +32,7 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * Unreal Engine 4 - Manuel Bastioni 1.5 to Unreal Engine 4 #4 - https://www.youtube.com/watch?v=F0MBgWC-Sr0
 * Unreal Engine 4 - ManuelbastioniLAB 1.6 - https://www.youtube.com/watch?v=nv1jdB_vLVE
 * Blender UE4 Character ManuelLab - https://www.youtube.com/watch?v=M2NNlkroTNY
+* Makehuman to UE4 Skeleton Reassignment Addon - https://gist.github.com/Bioblaze/5f2016f1d63af8799e985918751dc760
 
 ### Unity related
 
