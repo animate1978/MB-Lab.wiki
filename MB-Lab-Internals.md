@@ -185,6 +185,7 @@ Morphs to describe different body types
 
 ### textures
 The texture maps for MB-Lab
+Displacement data (Red = Details, Green = Age factor, Blue = Tone factor, Alpha = Mass factor)
 
 * Example [human_female_albedo.png](https://github.com/animate1978/MB-Lab/blob/master/data/textures/human_female_albedo.png)
 
