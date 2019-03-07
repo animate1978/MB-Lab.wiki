@@ -1,5 +1,9 @@
 Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very few can achieve. There are literally thousands of references to both if you search for them but here I am going to paste links to tutorials, tips, tricks and tools to accompany MB-Lab and it's future.
 
+# Reaching out for help
+* Informal discussion on the MB-Lab Discord server: https://discordapp.com/invite/FuJGcVN
+* Forum style questions: https://blenderartists.org/t/mb-lab-1-7-3-release-for-blender-2-80/
+
 # GitHub Repositories
 
 * https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab
