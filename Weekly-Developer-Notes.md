@@ -1,5 +1,19 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 3/15/2019
+
+There was a lapse of a weekly dev note, this is mainly because at this time there have not been much updates to MB-Lab as there has been in the past, this is primarily due to the real world and it's tasks. However that is not to say that things are not moving forward.
+
+* The skin shader has not had a lot of attention lately but this will change in the coming weeks. There will be improvements to the procedural areas of the skin, these will be subtle differences but noticeable. There also might be some additional texture maps, actually they are masks for the procedural functions of this next version of the skin shader.
+
+* There is a known issue that is a particularly annoying bug, involving the Auto-updater. This bug will cause an error when you try to disable MB-Lab in Preferences. No this is not an attempt to keep you guys locked in forever (lol), this bug will then further cause errors if you try to re-enable MB-Lab right after. There is a work around, if you want to get rid of MB-Lab, which is to manually delete it in your file system, at this time there is no fix. This bug will not cause issues in the normal functionality of MB-Lab, it is being actively investigated.
+
+* Some minor GUI changes are to be expected in the near future, nothing too drastic at this time. There is talk to change the GUI even more so in the future though at this time there is no solid plan.
+
+
+***
+
+
 # 3/2/2019
 
 This day brings the release of MB-Lab 1.7.3, which is not a BIG release but an important one because it adds the inclusion of the Auto-Updater code by CGCookie, which had been worked on for the past week. This addition makes it possible to update your copy of MB-Lab to the most recent version. This also allows the user to make backups and restore older versions just in case we mess up and release a buggy version of MB-Lab (it has happened in the past).
