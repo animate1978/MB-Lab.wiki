@@ -2,7 +2,7 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 # 3/15/2019
 
-There was a lapse of a weekly dev note, this is mainly because at this time there have not been much updates to MB-Lab as there has been in the past, this is primarily due to the real world and it's tasks. However that is not to say that things are not moving forward.
+There was a lapse of a weekly dev note, because at this time there have not been much updates to MB-Lab as there has been in the past, this is primarily due to the real world and it's tasks. However that is not to say that things are not moving forward.
 
 * The skin shader has not had a lot of attention lately but this will change in the coming weeks. There will be improvements to the procedural areas of the skin, these will be subtle differences but noticeable. There also might be some additional texture maps, actually they are masks for the procedural functions of this next version of the skin shader.
 
