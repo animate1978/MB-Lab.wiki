@@ -1,5 +1,25 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 3/23/2019
+
+This weekend is all about the shaders, or more accurately, what is going on behind the scenes on the skin shader. Back in version 1.6.5 I changed the shader network to use the Principled BSDF node, thinking that this will be the best solution to the skin. Or at least so I thought. There was also some issues with the freckle generator, which really it looked like the characters contracted some deadly virus when cranked up to high values.
+
+It really became obvious when a user submitted their own shader solution to the group, I checked it out and the custom skin looked much better than the Principled BSDF skin I was using. I guess Principled BSDF is great for making PBR materials that are not human skin, or so the wisdom around the Internet goes. A lot of people use a custom SSS skin node networks anyway, so I began to tweak the shader and over the past week have made some serious progress. I would post some still images but don't want to ruin surprises, plus if you go to the Discord server you will see some small incremental versions I have posted, on my own hard drive are dozens of stills of shader development renders. Maybe someday compile them all into a video and post it on Youtube or something.
+
+One feature that was lacking was veins. The user submitted shader had procedural veins added so I went and replicated the node to fit with the rest of the shader network, so now this procedural vein network's color is controlled via the skin complexion, so if your character happens to be green the veins will change color accordingly. The effect is subtle but it's there, however the effect is user controllable as well so you can either make them very obvious or non existent.
+
+The main issue is now there is once again a custom SSS shader group that replaces the Principled BSDF SSS, using two layers of SSS (instead of previous versions of three), one for the skin layer and the other for the subdermal color, the skin shader has evolved in a weeks time. The Cycles and EEVEE networks have both been reworked to use SSS in their own way but use the same reflection node group to be more uniform. They also use a density map, which is a painted on texture map. That is something that also has been developed is more maps meant for masks. In this case there are two additions, the density map and the freckle mask which isolates (for the most part) the freckles to areas that are painted in lighter values. These maps are also small in file size so it is not a huge increase to the total MB that MB-Lab currently occupies.
+
+These maps will also have to be added to the material engine code, as well as the JSON character config file, to each character, for each gender too. So while this week has seen some serious progress in the developmental stage of shader work, it is going to be some time before this will make it into the master branch as these maps will have to be painted out one by one. In the past there has been issues where things were rushed and errors were made, don't want to do it this time again so I want to make sure that the shader works and the code works before I make that merge into master, which at this time is not even in the Dev branch.
+
+In my workflow I make a temp shader development file, do all the adding, deleting, modifying and adjusting and of course the hours of render time, then when it is ready to be added to the "production" blend file (humanoid.blend), I open up another instance of Blender and replicate the whole thing in one go, which is time consuming and borderline insanely irritating that I have to repeat it all but it is MUCH safer this way than other hacks or tricks.
+
+This change in shader nodes will also happen to the eyes and the teeth. It just has not been worked on as much as the skin just yet. There is plans though to add veins to the eyes, making them a bit more procedural as well though still keeping the iris texture map. The teeth won't have much changed, other than the stated above.
+
+Again there is no change in the master branch of version 1.7.3 but soon there will be a new version, with a slightly different look to the GUI (and that is at best) and of course the overhaul of the shaders.
+
+
+***
 # 3/15/2019
 
 There was a lapse of a weekly dev note, because at this time there have not been much updates to MB-Lab as there has been in the past, this is primarily due to the real world and it's tasks. However that is not to say that things are not moving forward.
