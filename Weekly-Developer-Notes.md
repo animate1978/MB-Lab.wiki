@@ -1,5 +1,25 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+
+# 4/14/2019
+
+The shader rework has been mostly completed and is now in the Dev branch, along with the changes to the code, as well as a new texture mask and a change in scaling of the sub dermal map.
+
+The eye is completely procedural now, there is now a new shader in the library for the iris, this was done because the original tests did not go well with the way MB-Lab works. So the polygons where the iris would be were reassigned to the new iris shader. The pupil area was fixed as well.
+
+The skin shader has undergone a complete transformation and the skin editor values have been tuned to the optimal settings for human skin, these values of course can be changed to your liking. One thing to note is the skin oil, the skin assumes there is oil, this value just changes the sheen of it, whether it looks ultra slick or rough. I may have to change the name of the value before it goes into production.
+
+The lighting startup is now set to False by default, this was causing a minor startup bug that would reapply lights to a WIP character if you deleted the lights. This corrects that bug.
+
+The scaling of the sub dermal map was to save on file size, this reduced it by 2 MB for each map. The detail is not needed as much for the SSS effect it is intended for.
+
+The texture masks are a new feature that might have future use in other areas but for now the only one is for the freckles, this is a grey scale image that uses lighter values to expose more freckles than the darker areas.
+
+It is getting closer to version 1.7.4
+
+
+***
+
 # 3/23/2019
 
 This weekend is all about the shaders, or more accurately, what is going on behind the scenes on the skin shader. Back in version 1.6.5 I changed the shader network to use the Principled BSDF node, thinking that this will be the best solution to the skin. Or at least so I thought. There was also some issues with the freckle generator, which really it looked like the characters contracted some deadly virus when cranked up to high values.
