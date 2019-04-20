@@ -1,6 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 4/20/2019
+
+MB-Lab 1.7.4 was released to the public today. This was an experimental release in that I merged the Dev branch to master on Thursday but wanted to see some traffic go through Github first to see how many clones it would get over the next couple days before making that "official" release announcement.
+
+However it doesn't come without it's fair share of issues that are irritating to say the least.
+
+* The Eye shader looks weird.
+* The Area lights in EEVEE are a little high, they need to be fixed.
+
+
+***
+
 # 4/14/2019
 
 The shader rework has been mostly completed and is now in the Dev branch, along with the changes to the code, as well as a new texture mask and a change in scaling of the sub dermal map.
