@@ -8,6 +8,7 @@ This is the start of the shader and texture revamp that will replace the current
 
 * Procedural Eyeball - Replaces the texture map based eyeball
 * New Textures - Redoing the texture maps for added realism
+* New Tongue shader - This needs to be made for more realism
 
 ***
 
