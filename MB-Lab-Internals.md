@@ -1,5 +1,7 @@
 # MB-Lab Modules
 
+MB-Lab is composed of several Python scripts and JSON data files, as well as a blend file and texture image maps.
+
 
 ***
 
@@ -36,31 +38,32 @@ Handles the animation import and assigning to skeleton...
 
 ### humanoid.py
 
-Handles much of the character changing functions including Auto-Modelling.
+* Builds The Character
+* Handles much of the character changing functions including Auto-Modelling.
 
 ***
 
 ### materialengine.py
 
-This is where the image textures get loaded and applied to nodes
+* This is where the image textures get loaded and applied to nodes
 
 ***
 
 ### morphengine.py
 
-This is where the morphs of the character are loaded from JSON files
+* This is where the morphs of the character are loaded from JSON files
 
 ***
 
 ### proxyengine.py
 
-Handles the Proxy Fitting functions
+* Handles the Proxy Fitting functions
 
 ***
 
 ### skeletonengine.py
 
-Loads and applies the skeleton (either FK or IK) to the character
+* Loads and applies the skeleton (either FK or IK) to the character
 
 ***
 
@@ -99,6 +102,7 @@ Realistic Shaders
 * MBlab_human_eyes
 * MBlab_cornea
 * MBlab_human_skin
+* MBlab_iris
 
 Cell Shaders
 
