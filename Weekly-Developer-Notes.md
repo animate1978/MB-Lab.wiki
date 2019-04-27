@@ -1,6 +1,14 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 4/27/2019
+
+Not much has changed this week, only a small edit was committed to the Dev branch. The iris texture input was changed to UV as the iris texture would "swim" if you animated the eyes. Now the texture is locked in place.
+
+The tongue in the next version will have it's own dedicated shader for it. Currently it uses the same shader as the skin so if you change the complexion of the skin, you also change the color of the tongue. Not realistic and at value 1.0 makes the tongue look black.
+
+***
+
 # 4/20/2019
 
 MB-Lab 1.7.4 was released to the public today. This was an experimental release in that I merged the Dev branch to master on Thursday but wanted to see some traffic go through Github first to see how many clones it would get over the next couple days before making that "official" release announcement.
