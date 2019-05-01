@@ -2,6 +2,10 @@
 
 This is a project that NEEDS to be reverse engineered in order for the group to continue development on base models and the associated data. It is quite a complex addon, using several scripts that call upon each other for this function or that. The JSON data is what needs to be decoded, as it contains the information that is key to developing new base models.
 
+Related -
+* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
+
+
 # Shader Project
 
 This is the start of the shader and texture revamp that will replace the current ones. The reasoning is simply to try to achieve a better sense of realism than what currently is in the master repository. The Principled BSDF node is useful for shading a variety of objects, it is not so useful for human skin.
@@ -15,7 +19,6 @@ This is the start of the shader and texture revamp that will replace the current
 # Features / Ideas
 
 * Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
-* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
 
 ***
 # MB-Lab 1.7.x Compliment Addons
