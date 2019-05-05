@@ -2,14 +2,14 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 # Reaching out for help
 * Informal discussion on the MB-Lab Discord server: https://discordapp.com/invite/FuJGcVN
-* Forum style questions: https://blenderartists.org/t/mb-lab-1-7-3-release-for-blender-2-80/
+* Forum style questions: https://blenderartists.org/t/mb-lab-release-for-blender-2-80/1138777
 
 # GitHub Repositories
 
 * https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab
 * https://github.com/blaisefaint/CMU-Mo-Cap-Pose-Library
 * https://github.com/blaisefaint/MB-Lab_Specific_Assets
-
+* https://github.com/whyoh/blender_clothing_tools
 
 # Videos
 
