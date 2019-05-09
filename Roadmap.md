@@ -15,6 +15,15 @@ This is the start of the shader and texture revamp that will replace the current
 * New Tongue shader - This needs to be made for more realism
 
 ***
+# Unreal 4
+
+There is a significant portion of users that express interest in using MB-Lab for Unreal 4. So here are some tools to help with that process.
+
+* GYAZ Export Tools https://github.com/helluvamesh/GYAZ-Export-Tools
+* FBX Bundle for Unreal and Unity export via : http://renderhjs.net/fbxbundle/ (NOT 2.80 compatible yet)
+* Studiostry Unreal Project https://github.com/studiostry/UE4MBLabCharacterStudy
+
+***
 
 # Features / Ideas
 
@@ -24,9 +33,8 @@ This is the start of the shader and texture revamp that will replace the current
 # MB-Lab 1.7.x Compliment Addons
 
 * Hair system based on polygons, or baked from particle hair (https://www.blendswap.com/blends/view/48987)
-* FBX Bundle for Unreal and Unity export via : http://renderhjs.net/fbxbundle/ (NOT 2.80 compatible yet)
 * Conversion to Rigify rig via https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab 
-* Bake Principled BSDF inputs to texture maps so skin editor changes can be finalized (https://github.com/danielenger/Principled-Baker)
+
 
 ***
 
