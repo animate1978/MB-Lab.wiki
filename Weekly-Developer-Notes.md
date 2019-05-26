@@ -1,6 +1,17 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 5/26/2019
+
+Developments have been slow this month due to other commitments.
+
+The Blender developers did some API changes that have introduced a bug into the BVH animation function. It is recommended that you do NOT use this, it will fail. If you need to use the BVH animation function use a previous version of MB-Lab _(1.7.3 or earlier for instance)_
+
+The MINIMUM Blender version was changed from 2.80.00 to 2.80.70
+
+
+***
+
 # 4/27/2019
 
 Not much has changed this week, only a small edit was committed to the Dev branch. The iris texture input was changed to UV as the iris texture would "swim" if you animated the eyes. Now the texture is locked in place.
