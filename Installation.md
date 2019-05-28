@@ -3,7 +3,9 @@
 ## IMPORTANT
 
 Because of how Github packages releases this **WILL** affect how you install MB-Lab if downloading from the **[release page](https://github.com/animate1978/MB-Lab/releases) ONLY!** If you [download a clone](https://github.com/animate1978/MB-Lab/archive/master.zip) where Github renames it **MB-Lab-master**, you will not have issues.
-You need to go to that directory and rename it from **MB-Lab 1.x.x** to **MB-Lab-1-x-x** or **MBLAB170** if you want to be simple, **just get rid of the periods in the directory name** and Blender will recognize it and add the addon to the list.
+You need to go to that directory and rename it from **MB-Lab 1.x.x** to **MB-Lab-1-x-x** or **MBLAB** if you want to be simple, **just get rid of the periods in the directory name** and Blender will recognize it and add the addon to the list.
+
+# Blender Installation
 
 ### Step 1
 
@@ -51,3 +53,19 @@ Click on "Remove" button
 ![](https://raw.githubusercontent.com/animate1978/MB-Lab/master/docs/images/hot_to_remove01.png)
 
 **It is VERY important to not have multiple copies of ManuelBastioniLAB or MB-Lab, there will be conflicts! Remove the old version first, then install from file the new version.**
+
+# MANUAL INSTALLATION
+
+You can manually install MB-Lab as well. You need to unzip MB-Lab to the following directories for your OS.
+
+## Windows 7
+
+C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons
+
+## Windows 10
+
+(WIP)
+
+## Linux
+
+/home/USERNAME/.config/blender/2.80/scripts/addons/
