@@ -1,4 +1,10 @@
-FAQ taken from (www.manuelbastioni.com). **NOTE** that MB-Lab is a modification of the original ManuelBastioniLAB, and therefore point `1.12` applies. This means that characters generated with MB-Lab fall under AGPL3. We cannot change this as these rights belong to Manuel (the original author), which we have not been able to contact.
+FAQ taken from (www.manuelbastioni.com). 
+
+**NOTE** that MB-Lab is a modification of the original ManuelBastioniLAB, and therefore **point `1.12`** applies.
+
+**This means that characters generated with MB-Lab fall under AGPL3.**
+
+We **cannot** change this as these rights belong to Manuel _(the original author)_, which we have not been able to contact.
 
 ***
 
