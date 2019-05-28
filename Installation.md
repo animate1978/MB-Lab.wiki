@@ -46,6 +46,9 @@ Close the User Preferences window. Press "N" to make the Sidebar with the MB-Lab
 
 # Uninstall MB-Lab
 
+**NOTE! Due to the Auto-Updater code having some bugs, at this time it is recommended that you MANUALLY DELETE MB-Lab if you choose to disable or remove MB-Lab.**
+
+
 In Blender, open the user preferences window, choosing File → User Preferences
 
 In the addons tab, look for Characters → MB-Lab
@@ -62,7 +65,7 @@ You can manually install MB-Lab as well. You need to unzip MB-Lab to the followi
 
 ## Windows 7
 
-C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons
+`C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons\`
 
 ## Windows 10
 
@@ -70,4 +73,4 @@ C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons
 
 ## Linux
 
-/home/USERNAME/.config/blender/2.80/scripts/addons/
+`/home/USERNAME/.config/blender/2.80/scripts/addons/`
