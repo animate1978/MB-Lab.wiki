@@ -3,6 +3,7 @@
   - [Documentation](https://github.com/animate1978/MB-Lab/wiki/Documentation)
   - [Character Model Licensing](https://github.com/animate1978/MB-Lab/wiki/Asset-Licensing)
   - [Links](https://github.com/animate1978/MB-Lab/wiki/Links)
+  - [Brainstorm](https://github.com/animate1978/MB-Lab/wiki/Brainstorm)
 
 Development
 
