@@ -27,6 +27,7 @@ There is a significant portion of users that express interest in using MB-Lab fo
 
 # Features / Ideas
 
+* HairNet, create hair guides from objects - https://github.com/NicSJ/HairNet
 * Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
 
 ***
