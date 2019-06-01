@@ -1,6 +1,19 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/1/2019
+
+The Blender API has been frozen, which is good news for addon developers as we don't have to keep playing catch up with bug fixes.
+
+The [BVH animation import bug](https://github.com/animate1978/MB-Lab/issues/120) has been fixed, this was due to a change in the Blender API.
+
+The long standing [Blender bug](https://developer.blender.org/T60034) that caused headaches for users wanting to use the Muscle system in MB-Lab has been fixed as well, thus rendering the [issue](https://github.com/animate1978/MB-Lab/issues/20) solved.
+
+Now the next wip is fixing the EEVEE end of the human skin shader as well as create the tongue shader.
+
+Also as a side note there has been a little progress in decoding the JSON data, this information will be added to the wiki at a later date.
+
+***
 # 5/26/2019
 
 Developments have been slow this month due to other commitments.
