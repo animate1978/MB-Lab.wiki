@@ -10,7 +10,7 @@ Results will be shared here and on the Discord channel from 2019-06-02 (you can 
 -----
 And here are the results of the survey (2019-06-02)!
 - Full results (archived - prevent modification): https://docs.google.com/forms/d/e/1FAIpQLSdbNPtwosFh-kWdXHsTJNQ1ab0xNAazqSiixpeomNPvbGZu_g/viewanalytics
-- Full results (new): https://docs.google.com/forms/d/e/1FAIpQLSdMiy6ow2Mr6IzqLuHx1b63GaXtXSjj3cASn4btQMLz7q4AQg/viewform
+- New survey (always open): https://docs.google.com/forms/d/e/1FAIpQLSdMiy6ow2Mr6IzqLuHx1b63GaXtXSjj3cASn4btQMLz7q4AQg/viewform
 
 **TODO image**
 
