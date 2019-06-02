@@ -12,7 +12,7 @@ And here are the results of the survey (2019-06-02)!
 - Full results (archived - prevent modification): https://docs.google.com/forms/d/e/1FAIpQLSdbNPtwosFh-kWdXHsTJNQ1ab0xNAazqSiixpeomNPvbGZu_g/viewanalytics
 - New survey (always open): https://docs.google.com/forms/d/e/1FAIpQLSdMiy6ow2Mr6IzqLuHx1b63GaXtXSjj3cASn4btQMLz7q4AQg/viewform
 
-**TODO image**
+![Survey graphs](https://blenderartists.org/uploads/default/original/4X/a/0/3/a035642a4a1d524b902f416e092ea02db47b5d44.png)
 
 It is very interesting to see that almost everyone of the 13 respondends had different use-cases.
 
