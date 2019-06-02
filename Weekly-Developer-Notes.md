@@ -3,13 +3,13 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 # 6/1/2019
 
-The Blender API has been frozen, which is good news for addon developers as we don't have to keep playing catch up with bug fixes.
+* The Blender API has been frozen, which is good news for addon developers as we don't have to keep playing catch up with bug fixes.
 
-The minimum Blender version for 'master' is 2.80.72
+* The minimum Blender version for 'master' is 2.80.72
 
-The [BVH animation import bug](https://github.com/animate1978/MB-Lab/issues/120) has been fixed, this was due to a change in the Blender API.
+* The [BVH animation import bug](https://github.com/animate1978/MB-Lab/issues/120) has been fixed, this was due to a change in the Blender API.
 
-The long standing [Blender bug](https://developer.blender.org/T60034) that caused headaches for users wanting to use the Muscle system in MB-Lab has been fixed as well, thus rendering the [issue](https://github.com/animate1978/MB-Lab/issues/20) solved.
+* The long standing [Blender bug](https://developer.blender.org/T60034) that caused headaches for users wanting to use the Muscle system in MB-Lab has been fixed as well, thus rendering the [issue](https://github.com/animate1978/MB-Lab/issues/20) solved.
 
 Now the next wip is fixing the EEVEE end of the human skin shader as well as create the tongue shader.
 
