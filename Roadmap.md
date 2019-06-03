@@ -37,7 +37,6 @@ There is a significant portion of users that express interest in using MB-Lab fo
 ***
 # MB-Lab 1.7.x Compliment Addons
 
-* Hair system based on polygons, or baked from particle hair (https://www.blendswap.com/blends/view/48987)
 * Conversion to Rigify rig via https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab 
 
 
