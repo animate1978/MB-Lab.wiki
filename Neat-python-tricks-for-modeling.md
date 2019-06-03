@@ -1,5 +1,5 @@
-*** Posing**
-  *** Change bone position using using python **
+* Posing
+  * Change bone position using using python 
         * Rotation:    bpy.context.object.pose.bones["IK_control_hd"].rotation_mode = 'X,Y,Z'
                        bpy.context.object.pose.bones["IK_control_hd"].rotation_euler=[x,y,z]
                        _Here x,y, and z are the angles you want to rotate the bone to in radians_
