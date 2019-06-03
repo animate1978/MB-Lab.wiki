@@ -1,3 +1,7 @@
+# Baking Skin Editor
+
+For lack of better wording, this would be an option to bake the skin editor changes to texture.
+
 # Reverse Engineering 
 
 This is a project that NEEDS to be reverse engineered in order for the group to continue development on base models and the associated data. It is quite a complex addon, using several scripts that call upon each other for this function or that. The JSON data is what needs to be decoded, as it contains the information that is key to developing new base models.
