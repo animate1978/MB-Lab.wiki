@@ -14,10 +14,10 @@ Related -
 
 This is the start of the shader and texture revamp that will replace the current ones. The reasoning is simply to try to achieve a better sense of realism than what currently is in the master repository. The Principled BSDF node is useful for shading a variety of objects, it is not so useful for human skin.
 
-* Procedural Eyeball - Replaces the texture map based eyeball
-* New Textures - Redoing the texture maps for added realism
-* New Tongue shader - This needs to be made for more realism
-* New Fingernail shader - Idea to change the color of the nails
+* Procedural Eyeball - Replaces the texture map based eyeball - DONE
+* New Textures - Redoing the texture maps for added realism - WIP
+* New Tongue shader - This needs to be made for more realism - TODO
+* New Fingernail shader - Idea to change the color of the nails - TODO
 
 ***
 # Unreal 4
