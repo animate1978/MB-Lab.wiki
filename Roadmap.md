@@ -17,6 +17,7 @@ This is the start of the shader and texture revamp that will replace the current
 * Procedural Eyeball - Replaces the texture map based eyeball
 * New Textures - Redoing the texture maps for added realism
 * New Tongue shader - This needs to be made for more realism
+* New Fingernail shader - Idea to change the color of the nails
 
 ***
 # Unreal 4
