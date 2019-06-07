@@ -1,6 +1,20 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/7/2019
+
+* The Developmental version of MB-Lab 1.7.5 has some GUI changes, there are icons everywhere now. Gone are the checkboxes at startup for Cycles, EEVEE and such, now they are icon buttons. Also more options have icons added. So far users show approval on this change.
+
+* More progress has been made decoding the JSON files, one of our users has been making some great headway into understanding each files relationship with each other, which is quite intricate. So slowly we make more progress towards replacing the base models and morphs with a new license (BUT DON'T EXPECT IT SOON!)
+
+* The minimum Blender version in Dev is now 2.80.74.
+
+* The EEVEE part of the human skin shader has been corrected, at least for now, the skin was too glossy compared to the Cycles network.
+
+* Document imagery has been changed to Blender 2.80, the plan is to replace all "OLD" imagery of Blender and older versions of ManuelBastioniLAB. As well as updating the docs of course.
+
+***
+
 # 6/1/2019
 
 * The Blender API has been frozen, which is good news for addon developers as we don't have to keep playing catch up with bug fixes.
