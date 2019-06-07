@@ -11,7 +11,7 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 * The EEVEE part of the human skin shader has been corrected, at least for now, the skin was too glossy compared to the Cycles network.
 
-* Document imagery has been changed to Blender 2.80, the plan is to replace all "OLD" imagery of Blender and older versions of ManuelBastioniLAB. As well as updating the docs of course.
+* Document imagery has begun to be changed to Blender 2.80, the plan is to replace all "OLD" imagery of Blender and older versions of ManuelBastioniLAB. As well as updating the docs of course.
 
 ***
 
