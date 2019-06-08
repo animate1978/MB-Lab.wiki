@@ -5,7 +5,7 @@ Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 * The Developmental version of MB-Lab 1.7.5 has some GUI changes, there are icons everywhere now. Gone are the checkboxes at startup for Cycles, EEVEE and such, now they are icon buttons. Also more options have icons added. So far users show approval on this change.
 
-* More progress has been made decoding the JSON files, one of our users has been making some great headway into understanding each files relationship with each other, which is quite intricate. So slowly we make more progress towards replacing the base models and morphs with a new license (BUT DON'T EXPECT IT SOON!)
+* More progress has been made decoding the JSON files, one of our users has been making some great headway into understanding each files relationship with each other, which is quite intricate. So slowly we make more progress towards replacing the base models and morphs with new ones and eventually a new license (BUT DON'T EXPECT IT SOON!)
 
 * The minimum Blender version in Dev is now 2.80.74.
 
