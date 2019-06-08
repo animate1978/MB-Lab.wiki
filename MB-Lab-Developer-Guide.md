@@ -22,6 +22,10 @@ It is highly recommended that you run Blender with the --debug operator
 
 https://developer.blender.org/
 
+## Documentation
+
+Blender API - https://docs.blender.org/api/master/
+
 # MB-Lab Dev Tools
 
 These are either older working tools that require Blender 2.79 OR they are tools that are from other projects that could be modified to work with the current code. **HIGHLY EXPERIMENTAL**
