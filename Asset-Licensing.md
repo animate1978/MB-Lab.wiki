@@ -4,7 +4,7 @@ FAQ taken from (www.manuelbastioni.com).
 
 **This means that characters generated with MB-Lab fall under AGPL3.**
 
-We **cannot** change this as these rights belong to Manuel _(the original author)_, which we have not been able to contact.
+We **cannot** change this as these rights belong to Manuel _(the original author)_, which we have not been able to contact. Thus much of the following is invalid and is only here for historical basis.
 
 ***
 
