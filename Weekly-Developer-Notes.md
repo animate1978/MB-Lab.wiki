@@ -1,6 +1,14 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/14/19
+
+A new feature has been added to the Dev branch - Saving and Loading of Bone Rotation offsets. With this feature, you'll be able to tweak XYZ bone rotations, store in a file for a specific BVH Animation ( or more depending on the adjustments ) and then simply load this file whenever you want to reuse that BVH animation and the tweaked bones will self-adjust.
+
+The documents have been updated as well, replaced all the older Blender 2.79 and ManuelBastioniLAB imagery with MB-Lab and Blender 2.80 screenshots.
+
+***
+
 # 6/7/2019
 
 * The Developmental version of MB-Lab 1.7.5 has some GUI changes, there are icons everywhere now. Gone are the checkboxes at startup for Cycles, EEVEE and such, now they are icon buttons. Also more options have icons added. So far users show approval on this change.
