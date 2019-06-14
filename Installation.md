@@ -77,3 +77,16 @@ You can manually install MB-Lab as well. You need to unzip MB-Lab to the followi
 ## Linux
 
 `/home/USERNAME/.config/blender/2.80/scripts/addons/`
+
+
+# Upgrading via the Auto-Updater
+
+Starting with MB-Lab 1.7.3 it is now possible to upgrade MB-Lab without having to install each time.
+
+The updater can auto check at a user defined set interval.
+
+The updater also can make backups of MB-Lab so if by chance a buggy version is released, this can revert back to working version.
+
+The only downside is that the updater works from version 1.7.3 onward so it is not possible to revert back to previous versions, so this makes it a pretty important update as well.
+
+![](https://github.com/animate1978/MB-Lab/blob/master/docs/images/auto_updater_173.png)
