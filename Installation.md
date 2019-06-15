@@ -14,6 +14,8 @@ This is because if you install an addon with periods, Blender assumes it is a fi
 
 ### Step 1
 
+This method using the **GitHub releases WILL CAUSE PROBLEMS!!! Read Above!**
+
 In Blender, open the user preferences window, choosing File → User Preferences in Blender **2.79**
 
 OR
