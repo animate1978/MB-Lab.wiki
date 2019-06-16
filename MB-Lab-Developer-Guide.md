@@ -18,7 +18,7 @@ Any text editor will work really but there are some tools that make it easier
 
 # Blender
 
-It is highly recommended to download daily builds of Blender (or build if that suits your workflow), this will hopefully ensure that MB-Lab will be "stable" with Blender as it continues to be developed. Currently the Python API is frozen, so this means less issues with code but this does not mean MB-Lab is error free.
+It is highly recommended to download daily builds of Blender (or build if that suits your workflow), this will hopefully ensure that MB-Lab will be "stable" with Blender as it continues to be developed.
 
 ## Blender 2.80 Beta Daily Builds
 
