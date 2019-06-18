@@ -1,6 +1,29 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/18/19
+
+Normally our weekly notes are on the weekends but something happened that needs to documented.
+
+Somehow the humanoid_library.blend file became somewhat corrupted. In a way that only the Human Female and Male models, the FK rig, the IK Rig and the Face Rig were "editable", meaning that the others such as the Muscles and the Anime models were not visible nor could you edit them. They were there, but not. This was found out during the investigation of [this bug](https://github.com/animate1978/MB-Lab/issues/137#issue-456673318) and one could not access the muscle system in the file. Panic! WHAT!!
+
+Looking at the Blender file and the Data API in the Outliner it was obvious the data was there. Something happened to make it currently impossible to fix. I started to go back through the backups, with the current Blender build the same thing was seen all the way back to the original 1.6.1 version. So this was a Blender issue, not a file issue. I could still create characters in MB-Lab. The Anime and the Muscles did append from humanoid_library.blend, so the ideas started to pop. How to fix this? Whatever happened to the translation over time between file versions of 2.79 and 2.80 this was correctable.
+
+So surgery began and I started to extract each and every mesh, armature and whatever else, save them as separate files. I could append them back into a single file once more. Just a little differently this time with Blender 2.80 in mind, rather than letting Blender convert the Layers to Collections, this file was designed specifically for Blender 2.80 so this means that version 1.7.5 will have a different file. **This file is NOT backwards compatible**, which means that you will **NEED to have Blender 2.80.74, as of 6.17.2019** (I don't have the hash offhand).
+
+I began testing this file.
+
+Each model and armature was tested.
+
+Everything is working.
+
+What a scary couple of days. 
+
+This file will be committed soon, there is things that need fixing before it is ready. 
+
+
+***
+
 # 6/14/19
 
 A new feature has been added to the Dev branch - Saving and Loading of Bone Rotation offsets. With this feature, you'll be able to tweak XYZ bone rotations, store in a file for a specific BVH Animation ( or more depending on the adjustments ) and then simply load this file whenever you want to reuse that BVH animation and the tweaked bones will self-adjust.
