@@ -16,6 +16,6 @@ There is the ability to save and load BVH animations, so we should make use of t
 
 # Hair and clothing
 
-MakeHuman assets are licensed as Creative Commons Zero, so it's possible to use these for MB-Lab
+MakeHuman assets are licensed as CC-BY, so it's possible to use these for MB-Lab
 http://www.makehumancommunity.org/content/user_contributed_assets.html
 
