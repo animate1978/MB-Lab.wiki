@@ -1,6 +1,24 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/21/19
+
+It is the first day of summer, well at least in this part of the world. Marks for an new development update.
+
+The rigs of MB-Lab were updated over the past week due to inconsistent rolls between the base skeleton and the muscle rig.
+
+It was also found that MB-Lab does some strange things to the rigs after the appending of the data from humanoid_library, for instance the root bone and the entire spine bones are set with rolls of 0.00, but after the character is created these rolls change slightly by an average of 0.000009 (or something to that nature). Not sure if this will affect things downstream such as Rigify (which is how these rig bugs were discovered). I have not fully tested with the Rigify for MB-Lab addon though so I am not %100 the changes I made to the rigs will be corrected.
+
+There is new reports about the bump map, there have been changes made on my system but have yet to make it to the Dev branch. More or less it changes certain features that should not be "inverted".
+
+A lot of document changes have been happening over the last month as well, to try to update the imagery from Blender 2.79 to what Blender looks like now. During the past 6 months the GUI of Blender has changed quite a bit but is now frozen so more effort into taking current screenshots happened, which also helps users out considering the GUI of MB-Lab has changed as well. This also means a lot of old image files will be deleted since they are now obsolete.
+
+The humanoid_library.blend file has been reworked as mentioned before, which actually makes it easier for developers to modify the file (though it is recommended they should not unless they know exactly what they are doing), this was a pleasant surprise to figure out during the debugging of the rigs as well as the file surgery. What is known is that one can add new rigs and base meshes in quite easily by appending from a source file (this is the best form of practice), then if these changes are to be recognized by MB-Lab then some changes to the source code will need to be made but the actual practice of building a new character base mesh is easier knowing this information.
+
+Also the "release" of MB-Lab 1.7.5 should be around the time that Blender 2.80 comes out of the release candidate phases. The idea is to have a really solid build of MB-Lab for this release, each version upgrade since the 2.80 port has been a buildup to this, not this exact version really but the timing fit nicely, so a LOT of testing will happen before it is officially "released". Now that the GUI has been redone, that registering bug fixed, the rigs fixed (at least in testing), and new shader and animation files added testing should be done to ensure that by the time Blender 2.80.xx is finally released as production ready, MB-Lab should be too.
+
+***
+
 # 6/18/19
 
 Normally our weekly notes are on the weekends but something happened that needs to documented.
