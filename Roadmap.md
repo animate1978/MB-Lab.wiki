@@ -38,8 +38,11 @@ There is a significant portion of users that express interest in using MB-Lab fo
 ***
 # MB-Lab 1.7.x Compliment Addons
 
-* Conversion to Rigify rig via https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab 
+* Conversion to Rigify rig via https://github.com/danielenger/Rigify-for-MB-Lab
 
 
 ***
 
+# Dev Tools
+
+Also for lack of better wording, maybe a new repository for MB-Lab tools developed
