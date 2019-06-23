@@ -16,7 +16,7 @@ This is the start of the shader and texture revamp that will replace the current
 
 * Procedural Eyeball - Replaces the texture map based eyeball - DONE
 * New Textures - Redoing the texture maps for added realism - WIP
-* New Tongue shader - This needs to be made for more realism - TODO
+* New Tongue shader - This needs to be made for more realism - DONE
 * New Fingernail shader - Idea to change the color of the nails - TODO
 
 ***
@@ -33,6 +33,9 @@ There is a significant portion of users that express interest in using MB-Lab fo
 # Features / Ideas
 
 * HairNet, create hair guides from objects - https://github.com/NicSJ/HairNet
+
+The addition of some new way of adding hair has been discussed since the start of MB-Lab, maybe the above could do that
+
 * Animation presets for real time engines? (https://github.com/animate1978/MB-Lab/issues/9#issue-391749263)
 
 ***
