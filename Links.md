@@ -6,7 +6,7 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 
 # GitHub Repositories
 
-* https://github.com/danielenger/Rigify-Meta-Rig-for-MB-Lab
+* https://github.com/danielenger/Rigify-for-MB-Lab
 * https://github.com/blaisefaint/CMU-Mo-Cap-Pose-Library
 * https://github.com/blaisefaint/MB-Lab_Specific_Assets
 * https://github.com/whyoh/blender_clothing_tools
