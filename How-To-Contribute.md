@@ -19,3 +19,6 @@ There is the ability to save and load BVH animations, so we should make use of t
 MakeHuman assets are licensed as CC-BY, so it's possible to use these for MB-Lab
 http://www.makehumancommunity.org/content/user_contributed_assets.html
 
+# Bug testing
+
+MB-Lab is a BIG project and sometimes things go unnoticed, sometimes the developers don't fully test every single part of MB-Lab before releases are made, bug testing is an important part the development cycle.
