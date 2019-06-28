@@ -91,6 +91,7 @@ Various utilities for MB-Lab
 
 # MB-Lab Data
 
+The data of MB-Lab contains a library of JSON files that contain measurements, morphs, vertice locations and more. This is also where the main blend file and texture maps are located, the new animation BVH files as well. Some of the data has been converted to human readable format, others are too big to process at this time.
 
 ***
 
