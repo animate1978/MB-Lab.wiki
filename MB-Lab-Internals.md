@@ -1,13 +1,14 @@
 # MB-Lab Modules
 
-MB-Lab is composed of several Python scripts and JSON data files, as well as a blend file and texture image maps.
+MB-Lab is composed of several Python scripts and JSON data files, as well as a blend file and texture image maps. 
 
 
 ***
 
 ### _ init _.py
 
-This is the core of the addon.
+This is the core of MB-Lab.
+
 * Function calls
 * UI Elements
 
@@ -26,11 +27,10 @@ Contains various functions for every engine.
 
 ### animationengine.py
 
-Handles the animation import and assigning to skeleton...
+Handles the animation import and assigning to skeleton
 
 * Retargeting
 * Identifies Bones
-* Similar functions (expand)
 * Loads BVH files, saves and loads poses.
 
 
@@ -64,6 +64,28 @@ Handles the animation import and assigning to skeleton...
 ### skeletonengine.py
 
 * Loads and applies the skeleton (either FK or IK) to the character
+
+***
+
+The Auto-updater consists of several python files
+
+### addon_updater.py
+
+* The functions for the auto-updater
+
+### addon_updater_ops.py
+
+* The MB-Lab specific settings
+
+### preferences.py
+
+* The UI element for the auto-updater
+
+***
+
+### utils.py
+
+Various utilities for MB-Lab
 
 ***
 
@@ -103,6 +125,7 @@ Realistic Shaders
 * MBlab_cornea
 * MBlab_human_skin
 * MBlab_iris
+* MBLab_tongue
 
 Cell Shaders
 
@@ -118,6 +141,8 @@ Cell Shaders
 * MBLab_skeleton_face_rig
 
 **_WARNING! Editing humanoid_library.blend can cause irreversible damage! Do not edit unless you know exactly what you are doing!_**
+
+**The current Dev file has been rebuilt using Blender 2.80.74, this can cause errors if using an earlier Blender 2.80 build (such as Blender 2.80.45).**
 
 ***
 
@@ -188,8 +213,19 @@ Morphs to describe different body types
 * Example [type_common01.json](https://raw.githubusercontent.com/animate1978/MB-Lab/master/data/presets/human_female_base/type_common01.json)
 
 ### textures
-* The texture maps for MB-Lab
+
+The texture maps for MB-Lab
+
+Contains the following -
+
+* Albedo map
+* SSS map
+* Specular map
+* Roughness map
+* Bump map
 * Displacement data (Red = Details, Green = Age factor, Blue = Tone factor, Alpha = Mass factor)
+* Anime albedo
+* Eye texture (legacy for export to other rendering engines)
 
 * Example [human_female_albedo.png](https://github.com/animate1978/MB-Lab/blob/master/data/textures/human_female_albedo.png)
 
