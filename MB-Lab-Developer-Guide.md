@@ -1,11 +1,5 @@
 This is a developers guide on how to extend MB-Lab.
 
-# Branches
-
-There are two main branches, 'master' and 'Dev'.
-
-The 'master' branch is meant to be the release version of MB-Lab. The 'Dev' branch is the working developmental version of MB-Lab and is not meant for production use, it can contain buggy or incomplete code. The 'Dev' branch is also updated quite frequently as opposed to the 'master' branch, this is to keep other developers in the loop with current code. If you do develop for MB-Lab make sure you push to the 'Dev' branch of MB-Lab
-
 # Developer Tools
 
 ## IDE
@@ -15,6 +9,11 @@ Any text editor will work really but there are some tools that make it easier
 
 * Stani's Python Editor - https://sourceforge.net/projects/spe/ (Old but still useful)
 
+# Branches
+
+There are two main branches, 'master' and 'Dev'.
+
+The 'master' branch is meant to be the release version of MB-Lab. The 'Dev' branch is the working developmental version of MB-Lab and is not meant for production use, it can contain buggy or incomplete code. The 'Dev' branch is also updated quite frequently as opposed to the 'master' branch, this is to keep other developers in the loop with current code. If you do develop for MB-Lab make sure you push to the 'Dev' branch of MB-Lab
 
 # Blender
 
