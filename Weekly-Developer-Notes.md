@@ -1,6 +1,32 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 6/30/19
+
+This is the testing phase of MB-Lab 1.7.5.
+
+It is kind of a critical phase because I am trying to get the addon ready for the first RC of Blender 2.80, which soon after will be released officially. The last version of MB-Lab for Blender 2.79 was 1.6.5 and this version, 1.7.5, is the final buildup of the last 6 months. For some this has been an evolution in the making, which it has, remember that Blender 2.80 has been in Beta status and things worked or did not. There have been mistakes made, bugs introduced and squashed and more. In all this journey has been a learning experience for everyone.
+
+MB-Lab 1.7.5 is planned to be released in the next week or two once testing is done, plus some attempts to fix some weird bugs (nothing critical just weird).
+
+It has been some time since I opened up Blender 2.79 and used MB-Lab 1.6.5, so some screenshots have been made for later use in "marketing". None the less here are some highlights...
+
+* Blender 2.80 Port
+* GUI change
+* Auto-Updater (which caused a HUGE bug in the works for months)
+* Face Rig
+* EEVEE Shader work
+* Procedural Skin features
+* More Texture Maps
+* Various code clean up and optimizations
+
+In all the difference between MB-Lab 1.6.5 and 1.7.5 is very obvious when seen side by side.
+
+
+
+***
+
+
 # 6/21/19
 
 It is the first day of summer, well at least in this part of the world. Marks for an new development update.
