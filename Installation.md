@@ -74,15 +74,17 @@ You can manually install MB-Lab as well. You need to unzip MB-Lab to the followi
 
 `C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons\`
 
-## Windows 10
+## Windows 10 (assuming it is the same???)
 
-(WIP)
+`C:\Users\USERNAME\AppData\Roaming\Blender Foundation\Blender\2.80\scripts\addons\`
 
 ## Linux (Ubuntu, Debian...)
 
 `/home/USERNAME/.config/blender/2.80/scripts/addons/`
 
 ## MacOS
+
+`~/Library/Application Support/Blender/2.80/scripts/addons/`
 
 
 
