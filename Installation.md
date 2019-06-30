@@ -2,9 +2,11 @@
 
 ## IMPORTANT!!
 
-One of the most common issues is installation of MB-Lab, which we all admit is a pain because of how GitHub packages release ZIP files. Please read **CAREFULLY!!**
+One of the most common issues is installation of MB-Lab, which we all admit is a pain because of how GitHub packages release ZIP files. Please read _**CAREFULLY!!**_
 
-Because of how Github packages releases this **WILL** affect how you install MB-Lab if downloading from the **[release page](https://github.com/animate1978/MB-Lab/releases) ONLY!** If you [download a clone](https://github.com/animate1978/MB-Lab/archive/master.zip) where Github renames it **MB-Lab-master**, you will not have issues.
+If you **[download a clone](https://github.com/animate1978/MB-Lab/archive/master.zip)** where Github renames it **MB-Lab-master**, you will not have issues.
+
+Github packages releases **WILL** affect how you install MB-Lab if downloading from the **[release page](https://github.com/animate1978/MB-Lab/releases) ONLY!**
 
 GitHub packages ZIP files with the version numbers in the name. The folder **INSIDE** this ZIP file is what needs to be changed, rename it from **MB-Lab 1.x.x** to **MB-Lab-1-x-x** or **MBLAB** if you want to be simple, **just get rid of the periods in the directory name** and Blender will recognize it and add the addon to the list.
 
@@ -76,9 +78,12 @@ You can manually install MB-Lab as well. You need to unzip MB-Lab to the followi
 
 (WIP)
 
-## Linux
+## Linux (Ubuntu, Debian...)
 
 `/home/USERNAME/.config/blender/2.80/scripts/addons/`
+
+## MacOS
+
 
 
 # Upgrading via the Auto-Updater
@@ -92,3 +97,7 @@ The updater also can make backups of MB-Lab so if by chance a buggy version is r
 The only downside is that the updater works from version 1.7.3 onward so it is not possible to revert back to previous versions, so this makes it a pretty important update as well.
 
 ![](https://github.com/animate1978/MB-Lab/blob/master/docs/images/auto_updater_173.png)
+
+# Cloning via Git
+
+[Git docs](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
