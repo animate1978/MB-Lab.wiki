@@ -9,7 +9,7 @@ It is kind of a critical phase because I am trying to get the addon ready for th
 
 MB-Lab 1.7.5 is planned to be released in the next week or two once testing is done, plus some attempts to fix some weird bugs (nothing critical just weird).
 
-_EDIT - Just after writing this entry a new MAJOR bug was discovered in the Dev branch, related to the Face Rig. Over the past 24 hours still have not found the cause nor the solution._
+_EDIT - Just after writing this entry a [NEW SERIOUS BUG](https://github.com/animate1978/MB-Lab/issues/139) was discovered in the Dev branch, related to the Face Rig. Over the past 24 hours still have not found the cause nor the solution._
 
 It has been some time since I opened up Blender 2.79 and used MB-Lab 1.6.5, so some screenshots have been made for later use in "marketing". None the less here are some highlights...
 
