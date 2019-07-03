@@ -1,6 +1,14 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 07/03/19
+
+The Face Rig issue is not fully fixed but the cause was found, which was critical elements not added to the humanoid_library.blend file, which was caused when the file was rebuilt for Blender 2.80. The code was fixed, at least to Add the face rig however to delete there is still issues locally, so more testing with the next immediate builds of Blender is critical.
+
+Now the face rig is even more advanced, with the ability to load a FACS rig as well which will be explained on a later date. 
+
+***
+
 # 6/30/19
 
 This is the testing phase of MB-Lab 1.7.5.
@@ -9,7 +17,7 @@ It is kind of a critical phase because I am trying to get the addon ready for th
 
 MB-Lab 1.7.5 is planned to be released in the next week or two once testing is done, plus some attempts to fix some weird bugs (nothing critical just weird).
 
-_EDIT - Just after writing this entry a [NEW SERIOUS BUG](https://github.com/animate1978/MB-Lab/issues/139) was discovered in the Dev branch, related to the Face Rig. Over the past 24 hours still have not found the cause nor the solution._
+_EDIT - Just after writing this entry a [NEW SERIOUS BUG](https://github.com/animate1978/MB-Lab/issues/139) was discovered in the Dev branch, related to the Face Rig._
 
 It has been some time since I opened up Blender 2.79 and used MB-Lab 1.6.5, so some screenshots have been made for later use in "marketing". None the less here are some highlights...
 
