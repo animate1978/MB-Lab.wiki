@@ -85,10 +85,14 @@ The Auto-updater consists of several python files
 
 ### utils.py
 
-Various utilities for MB-Lab
+* Various utilities for MB-Lab
 
 ***
 
+### facerig
+
+WIP
+***
 # MB-Lab Data
 
 The data of MB-Lab contains a library of JSON files that contain measurements, morphs, vertice locations and more. This is also where the main blend file and texture maps are located, the new animation BVH files as well. Some of the data has been converted to human readable format, others are too big to process at this time.
@@ -136,6 +140,8 @@ Cell Shaders
 * MBlab_anime_eyes
 
 **FaceRig**
+
+As of MB-Lab 1.7.5 the Face Rig is now independent of humanoid_library.blend
 
 * Face_Rig_widgets
 * Phenome_rig
