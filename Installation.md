@@ -103,3 +103,13 @@ The only downside is that the updater works from version 1.7.3 onward so it is n
 # Cloning via Git
 
 [Git docs](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
+
+You can clone the MB-Lab project directly into your addon directory, this is how the developers work for instance.
+
+https://github.com/animate1978/MB-Lab.git
+
+There are two main branches.
+
+* Master - This is the "release" code.
+
+* Dev - This is the development code
