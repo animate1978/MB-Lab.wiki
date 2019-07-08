@@ -11,9 +11,11 @@ MB-Lab is an advanced addon that turns Blender in a powerful laboratory for huma
 
 MB-Lab is based off the now discontinued ManuelBastioniLAB. It has been developed by a community of programmers and artists to be used in the next generation of Blender.
 
+The next version, **MB-Lab 1.7.5** is planned for release after Blender leaves Beta status
+
 The lab is based on the 18 years experience gained during the realization of various 3d graphics projects and collects algorithms, prototypes and python scripts developed by Manuel Bastioni and donated to the world under Open Source license.
 
-### Max usability
+### Usability
 
 With few clicks in Blender now you can
 
@@ -74,13 +76,17 @@ The lab provides a library of preset that covers the most common human phenotype
 ### Advanced shaders
 
 * Supports Cycles and EEVEE
+* Procedural Eyeball shaders for Realistic Models (NEW)
+* Shaders for skin, teeth and tongue (New)
+* Texture maps for SSS, Roughness, Specular, Bump and Displacement
+* Cell shader for Anime models
 * Basic hair for human and anime, with advanced parametric shader.
 
 ![](https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/img/features/shaders_sm.png)
 
 ### Assets
 
-* Load new clothing and hair onto MB-Lab characters
+* Load new clothing and polygon hair onto MB-Lab characters
 * Proxy fitting to automatically fit with one-click clothes to the characters and their poses, without needing of vertgroups, weights or skeleton.
 
 ![]( https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/img/features/proxy01.png)
