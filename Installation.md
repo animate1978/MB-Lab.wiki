@@ -112,4 +112,4 @@ There are two main branches.
 
 * Master - This is the "release" code.
 
-* Dev - This is the development code
+* Dev - This is the development code _**NOTE : This branch can contain buggy code**_
