@@ -12,7 +12,7 @@ Related -
 
 # Shader Project
 
-This is the start of the shader and texture revamp that will replace the current ones. The reasoning is simply to try to achieve a better sense of realism than what currently is in the master repository. The Principled BSDF node is useful for shading a variety of objects, it is not so useful for human skin.
+This is a checklist of things that are done or need to do for the full shader rework.
 
 * Procedural Eyeball - Replaces the texture map based eyeball - DONE
 * New Textures - Redoing the texture maps for added realism - WIP
