@@ -1,7 +1,17 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
-# 07/03/19
+# 07/12/2019
+
+The Iris and Eyeball shaders have been updated, now they are half procedural and half texture. Giving the option we believe can be a good choice for users rather than being stuck with one or the other. This also adds some new textures and texture masks to the collection.
+
+There is also work being done to split up the code into a cleaner version of MB-Lab. Mainly it involves taking code from one file and splitting into logical modules rather than the current code, which works but it is messy and hard to follow at times. That change will happen at a later time, we were waiting to see if the changes would be included in this release but this will wait for now.
+
+MB-Lab 1.7.5 will be released soon, in the next few days ...
+
+***
+
+# 07/03/2019
 
 The Face Rig issue is not fully fixed but the cause was found, which was critical elements not added to the humanoid_library.blend file, which was caused when the file was rebuilt for Blender 2.80. The code was fixed, at least to Add the face rig however to delete there is still issues locally, so more testing with the next immediate builds of Blender is critical.
 
