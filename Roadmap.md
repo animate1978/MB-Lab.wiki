@@ -14,7 +14,7 @@ Related -
 
 This is a checklist of things that are done or need to do for the full shader rework.
 
-* Procedural Eyeball - Replaces the texture map based eyeball - DONE
+* Procedural Eyeball - Work to fix the mix between procedural and texture - WIP
 * New Textures - Redoing the texture maps for added realism - WIP
 * New Tongue shader - This needs to be made for more realism - DONE
 * New Fingernail shader - Idea to change the color of the nails - TODO
