@@ -1,6 +1,20 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 07/18/2019
+
+Did some more work on the eyeball shader, made the executive decision to go with just the texture map network rather than mix it with procedural. The problem was how the network is currently designed, it was having issues with SSS, you would set the value to something like 0.05 and then switch to the other network and the SSS on that would be canceled out. So you set the value to 0.051 and then switch back and then THAT would be canceled out. Strange behavior and it happened on both Cycles and EEVEE so it was not a bug but how the shader was built, I am assuming it just could not figure out the SSS between the two. The procedural network looked pretty bad too so while the nodes are still there in the file, currently it will not render. I am just keeping them there for future development. This means the eyeball shader is still technically a WIP but good enough for release.
+
+Also connected the iris bump texture to the shader, it was being loaded into MB-Lab but was never connected to it.
+
+On the fence with animation BVH files. So far have only added two to the repository but they look pretty bad and I am not an animator, at least not of human movement. Still leaving them in the directory but not sure if adding more would be useful or not. It's one of those ideas that sound good on paper but in practice doesn't work so well. That is the spirit of open source right? Introduce new experiments, see if they work? Well this is an experiment. It may or may not work or be useful for anyone at all. I figured it would be handy to see what the final outcome would be after downloading and converting animations. Maybe I will add the Mixamo to MB-Lab script to the project, or make a new repo just for it? Decisions...
+
+**The release date for MB-Lab 1.7.5 is set for July 20, 2019.**
+
+I think it is pretty stable right now and the last of the shader work has been completed.
+
+***
+
 # 07/12/2019
 
 The Iris and Eyeball shaders have been updated, now they are half procedural and half texture. Giving the option we believe can be a good choice for users rather than being stuck with one or the other. This also adds some new textures and texture masks to the collection.
