@@ -14,10 +14,15 @@ Related -
 
 This is a checklist of things that are done or need to do for the full shader rework.
 
+* New skin tone texture maps - Caucasian, Afro and Asian
+
 * Procedural Eyeball - Work to fix the mix between procedural and texture - WIP
 * New Textures - Redoing the texture maps for added realism - WIP
 * New Tongue shader - This needs to be made for more realism - DONE
 * New Fingernail shader - Idea to change the color of the nails - TODO
+
+* New Teeth shader - Because of the new skin tone idea, the albedo map affects teeth much like the tongue.
+* Edit Eyelash shader - This is altered because the different skin tone, make dedicated map for lashes.
 
 ***
 # Unreal 4
