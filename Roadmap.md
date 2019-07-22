@@ -21,7 +21,7 @@ This is a checklist of things that are done or need to do for the full shader re
 * New Tongue shader - This needs to be made for more realism - DONE
 * New Fingernail shader - Idea to change the color of the nails - TODO
 
-* New Teeth shader - Because of the new skin tone idea, the albedo map affects teeth much like the tongue.
+* Edit Teeth shader - Because of the new skin tone idea, the albedo map affects teeth much like the tongue.
 * Edit Eyelash shader - This is altered because the different skin tone, make dedicated map for lashes.
 
 ***
