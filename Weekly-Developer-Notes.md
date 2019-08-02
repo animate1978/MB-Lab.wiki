@@ -1,5 +1,12 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 08/02/2019
+
+Took a break from the project for a couple of weeks after release to focus on real world activities and events.
+
+During the downtime I started playing with a new skin shader, to replace the current model that in retrospect is not that great and consumes a good chunk of disk space with texture maps that are not really needed. Maps like roughness and specular, the SSS map, the bump map... pretty much most of them. The idea is to replace the texture maps with mask maps that drive procedural texturing instead of the current model which uses the maps for rendering features. This reduces the disk space since the masks don't have to be 2K resolution, one of them is like 256x256, not to mention the maps don't contain a lot of variation of color information so they are reduced in file size.
+
+***
 
 # 07/18/2019
 
