@@ -18,7 +18,7 @@ This is a checklist of things that are done or need to do for the full shader re
 
 * Procedural Eyeball - Work to fix the mix between procedural and texture - WIP
 * New Textures - Redoing the texture maps for added realism - WIP
-* New Tongue shader - This needs to be made for more realism - DONE
+* New Tongue shader - This needs to be made for more realism - REWORKED!
 * New Fingernail shader - Idea to change the color of the nails - TODO
 
 * Edit Teeth shader - Because of the new skin tone idea, the albedo map affects teeth much like the tongue.
