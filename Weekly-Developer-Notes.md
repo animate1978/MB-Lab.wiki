@@ -1,5 +1,16 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 08/10/2019
+
+This morning while developing new textures for model types I asked myself, why are there no Latino model types in MB-Lab? Yes the Asian type has a phenotype for Latino's but I think they should be in a whole new model type. So that is what I did, there are now Latino model types in MB-Lab!
+
+It was actually pretty easy, all I did was change the characters_config.json file for a new type, added this type into the list, copied the required Asian JSON files and renamed them the Latino prefixes.
+
+It works! However all I have done for now is the Female model, I still have a LOT of work to do for the Male.
+
+Hopefully all my changes will be added tomorrow.
+
+***
 # 08/02/2019
 
 Took a break from the project for a couple of weeks after release to focus on real world activities and events.
