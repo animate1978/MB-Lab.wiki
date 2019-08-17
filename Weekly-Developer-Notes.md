@@ -1,5 +1,28 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 08/17/2019
+
+Over the past week there have been quite a bit of changes to MB-Lab, as well as some experimentation with JSON files.
+
+First off the code, textures, new Latino type and shaders have been committed to the Dev branch of MB-Lab. It has officially become 1.7.6 because of these new features, previously I was just making changes and updating things as usual without thinking that any of this would become "things".
+
+So if you want to clone a copy of MB-Lab 1.7.6 go here - https://github.com/animate1978/MB-Lab/tree/Dev 
+
+The experimentation with JSON went smooth, with the only caveat is that the newly generated JSON files are over double in size due to the vertice information being more detailed in our version than Manuel's version.
+
+In the test I placed the newly generated JSON file of the Anime 1 character, also called f_an01 and in this case the file itself is f_an01_verts.json, into the data folder /vertices. I of course backed up the original file just in case, plus I really don't want to accidentally commit this experimental file to the Dev branch anyway. I booted up Blender, selected the Anime character and boom - MB-Lab successfully creates the character using the experimental JSON file. Well it doesn't directly import the JSON as a mesh, what happens is that MB-Lab appends the appropriate mesh from humanoid_library.blend and then uses JSON to manipulate the mesh.
+
+Here is a video of this test
+
+https://vimeo.com/353994274
+
+What is interesting is that there was no error at all from MB-Lab about the JSON files, usually when there is some kind of change there is almost always some kind of error, human error is usually the root cause but this test, it produced NOTHING.
+
+The code we used is freely available too so don't think that we are hiding this from you, no this tool is on GitHub as well - https://github.com/Noizirom/Blender-Python-Tool/blob/master/co_to_js.py 
+
+ We are still learning as we go but we are on that path now.
+
+***
 # 08/10/2019
 
 This morning while developing new textures for model types I asked myself, why are there no Latino model types in MB-Lab? Yes the Asian type has a phenotype for Latino's but I think they should be in a whole new model type. So that is what I did, there are now Latino model types in MB-Lab!
