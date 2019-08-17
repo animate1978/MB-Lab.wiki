@@ -243,7 +243,7 @@ Contains the following -
 Contains vertice info
 * Example - [Female Caucaisan](https://github.com/animate1978/MB-Lab/blob/master/data/vertices/f_ca01_verts.json)
 
-* REPLICATED
+* TESTED
 
 ### vgroups
 
