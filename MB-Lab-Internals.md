@@ -240,8 +240,10 @@ Contains the following -
 
 ### vertices
 
-Contains vertice info?
+Contains vertice info
 * Example - [Female Caucaisan](https://github.com/animate1978/MB-Lab/blob/master/data/vertices/f_ca01_verts.json)
+
+* REPLICATED
 
 ### vgroups
 
@@ -249,4 +251,4 @@ Contains vertice group data
 
 * Example - [Human Female Base VGroups](https://github.com/animate1978/MB-Lab/blob/master/data/vgroups/human_female_vgroups_base.json)
 
-* Data seems to be [Polygon Indice, Weight Value]
+* Data seems to be [Vertice Indice, Weight Value]
