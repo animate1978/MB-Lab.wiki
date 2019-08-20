@@ -4,13 +4,13 @@ This has been in the works for about a week as of this writing (08/20/19), this 
 
 JSON required for basic implementation
 
-Vertice
-Vertex Groups
-Polygons
-Bounding Box
-Joints
-Morphs
-Expressions
+* Vertice
+* Vertex Groups
+* Polygons
+* Bounding Box
+* Joints
+* Morphs
+* Expressions
 
 # Reverse Engineering 
 
