@@ -1,6 +1,16 @@
-# Baking Skin Editor
+# NEW Mesh Project
 
-For lack of better wording, this would be an option to bake the skin editor changes to texture.
+This has been in the works for about a week as of this writing (08/20/19), this is an attempt to build the required JSON files needed to generate a new character for MB-Lab. So far vertice and vertex groups have been successfully tested. 
+
+JSON required for basic implementation
+
+Vertice
+Vertex Groups
+Polygons
+Bounding Box
+Joints
+Morphs
+Expressions
 
 # Reverse Engineering 
 
@@ -19,7 +29,7 @@ This is a checklist of things that are done or need to do for the full shader re
 * Procedural Eyeball - Work to fix the mix between procedural and texture - WIP
 * New Textures - Redoing the texture maps for added realism - WIP
 * New Tongue shader - This needs to be made for more realism - REWORKED!
-* New Fingernail shader - Idea to change the color of the nails - TODO
+* New Fingernail shader - Idea to change the color of the nails - WIP
 
 * Edit Teeth shader - Because of the new skin tone idea, the albedo map affects teeth much like the tongue.
 * Edit Eyelash shader - This is altered because the different skin tone, make dedicated map for lashes.
