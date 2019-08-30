@@ -43,3 +43,7 @@ These are either older working tools that require Blender 2.79 OR they are tools
 
 * https://github.com/animate1978/Armature-Copy
 * https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/vertex_utils.py
+
+**NEW** Development tools
+
+* https://github.com/Noizirom/Blender-Python-Tool
