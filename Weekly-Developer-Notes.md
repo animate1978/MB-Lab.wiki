@@ -1,5 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+
+# 08/31/2019
+
+The Latino male and female vertice JSON have had Prettier run on them, making them human readable. More work needs to be done to those model types to make them look more Latino than they currently do. Expect changes to these files. The South American phenotype was added, that too needs to be fine tuned.
+
+More work has been done to export to JSON, now we have the ability to export vertice, vertex groups and polygons. Noizirom has done some excellent work to reverse engineer MB-Lab so that we can start replacing the mesh with new ones. We still need to figure out more JSON before we can fully do this but we are on our way.
+
+More work to the new skin shader has been in progress, specifically the lips. Added more texture to them via a Voroini node.
+
+More work to the freckle masks has been done, this too is a WIP and should be expected to change if you are using the Dev branch of MB-Lab.
+
+Also I alphabetized the character list in MB-Lab, though it is still the Caucasian female that is the default model type on start up.
+
 # 08/17/2019
 
 Over the past week there have been quite a bit of changes to MB-Lab, as well as some experimentation with JSON files.
