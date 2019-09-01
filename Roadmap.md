@@ -4,9 +4,9 @@ This has been in the works for about a week as of this writing (08/20/19), this 
 
 JSON required for basic implementation
 
-* Vertice
-* Vertex Groups
-* Polygons
+* Vertice - _Complete_
+* Vertex Groups - _Complete_
+* Polygons - _Complete_
 * Bounding Box
 * Joints
 * Morphs
