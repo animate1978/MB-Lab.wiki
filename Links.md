@@ -30,7 +30,6 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * Manuel Bastioni Lab Clothing Assets For Blender 2.8 Beta (Part I Quick How-to) - https://www.youtube.com/watch?v=2fN634AsvEo
 * Copy Weights in any pose - https://www.youtube.com/watch?v=49rajmR-Yhk&feature=youtu.be
 * Whyoh's blender_clothing_tools - https://github.com/whyoh/blender_clothing_tools
-* MB-Lab Demo Assets - https://github.com/animate1978/MB-Lab-DemoAssets
 
 
 ### Unreal Engine 4 related
