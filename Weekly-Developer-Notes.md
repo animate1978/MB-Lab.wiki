@@ -1,6 +1,13 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 09/07/2019
+
+Working on a new test model this week, after a model was found on Blendswap that is not only licensed as CC-0, which is ideal for this project, it is also well made. It is a bit high in the polygon count though at 60k faces.
+
+Created a new feature issue here - https://github.com/animate1978/MB-Lab/issues/161
+
+***
 # 08/31/2019
 
 The Latino male and female vertice JSON have had Prettier run on them, making them human readable. More work needs to be done to those model types to make them look more Latino than they currently do. Expect changes to these files. The South American phenotype was added, that too needs to be fine tuned.
