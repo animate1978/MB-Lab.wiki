@@ -1,6 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 09/13/2019
+
+Happy Friday the 13th! The stylized toon character test did NOT go well! So the toon character addition is being put on the backburner for now and focusing instead on getting 1.7.6 ready for release.
+
+* Latino model type - Needs review and testing again, it has been some time since it has been played with.
+* Fingernail shader - Adding to the rest of the models.
+* Skin Shader - Needs to be reviewed
+
+MB-Lab 1.7.6 should be released in the next week or so.
+
+***
+
 # 09/07/2019
 
 Working on a new test model this week, after a model was found on Blendswap that is not only licensed as CC-0, which is ideal for this project, it is also well made. It is a bit high in the polygon count though at 60k faces.
