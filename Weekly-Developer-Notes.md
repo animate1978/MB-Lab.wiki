@@ -1,6 +1,12 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 09/28/19
 
+There is going to be a delay in the release of MB-Lab 1.7.6 sadly. It was going to happen this weekend but due to a bug related to the new Nails shader, this has to be sorted out before release because it breaks MB-Lab and the rest of the shaders fail to load - resulting in a very off looking character. So until this gets fixed locally on my system and runs bug free I am putting this release on Hold for now.
+
+Hopefully I can consume enough caffeine to fix this so by the end of the weekend there will be a new version of MB-Lab.
+
+***
 # 09/13/2019
 
 Happy Friday the 13th! The stylized toon character test did NOT go well! So the toon character addition is being put on the backburner for now and focusing instead on getting 1.7.6 ready for release.
