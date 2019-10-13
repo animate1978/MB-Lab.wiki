@@ -1,5 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+
+# 10/13/19
+
+**MB-Lab 1.7.6**
+
+This morning I merged the Dev branch to the master, making MB-Lab 1.7.6 go live.
+
+This release was delayed quite a bit due to issues with the new nail shader, plus some real world issues that I will not discuss here, sorry for the long delay.
+
+Already I am looking at Blender 2.81 as the next development version of Blender for MB-Lab, there will be code changes because already there are bugs. The numpy site package included with Oct 12 build of Blender 2.81 is 1.17.0, while the version MB-Lab uses is 1.15.0, this causes an error at startup and MB-Lab fails to load. A quick fix until this bug is corrected is to take the site package of numpy from 2.80 and place it in 2.81. HOWEVER this is not a fail proof method and could cause issues downstream in other areas so be aware this is a hack.
+
+***
+
 # 09/28/19
 
 There is going to be a delay in the release of MB-Lab 1.7.6 sadly. It was going to happen this weekend but due to a bug related to the new Nails shader, this has to be sorted out before release because it breaks MB-Lab and the rest of the shaders fail to load - resulting in a very off looking character. So until this gets fixed locally on my system and runs bug free I am putting this release on Hold for now.
