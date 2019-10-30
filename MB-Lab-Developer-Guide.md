@@ -41,15 +41,3 @@ https://developer.blender.org/
 
 Blender API - https://docs.blender.org/api/master/
 
-# MB-Lab Dev Tools
-
-One idea is to create a new repository for new development tools. One needs to develop the tools though...
-
-These are either older working tools that require Blender 2.79 OR they are tools that are from other projects that could be modified to work with the current code. **HIGHLY EXPERIMENTAL**
-
-* https://github.com/animate1978/Armature-Copy
-* https://github.com/fnunnari/YALLAH/blob/master/BlenderScripts/addons/yallah/vertex_utils.py
-
-**NEW** Development tools
-
-* https://github.com/Noizirom/Blender-Python-Tool
