@@ -200,7 +200,9 @@ Contains measurement data
 
 ### pgroups
 
-Polygon Indices?
+Polygon Index
+
+* Data = Polygon Index
 
 ### phenotypes
 
@@ -226,9 +228,6 @@ The texture maps for MB-Lab
 Contains the following -
 
 * Albedo map
-* SSS map
-* Specular map
-* Roughness map
 * Bump map
 * Displacement data (Red = Details, Green = Age factor, Blue = Tone factor, Alpha = Mass factor)
 * Anime albedo
@@ -240,15 +239,16 @@ Contains the following -
 
 ### vertices
 
-Contains vertice info
+Contains vertex information for the base mesh.
 * Example - [Female Caucaisan](https://github.com/animate1978/MB-Lab/blob/master/data/vertices/f_ca01_verts.json)
 
-* TESTED
+* Data = vertex index at XYZ
+
 
 ### vgroups
 
-Contains vertice group data
+Contains vertex group data
 
 * Example - [Human Female Base VGroups](https://github.com/animate1978/MB-Lab/blob/master/data/vgroups/human_female_vgroups_base.json)
 
-* Data seems to be [Vertice Indice, Weight Value]
+* Data =  Vertex Index, Weight Value
