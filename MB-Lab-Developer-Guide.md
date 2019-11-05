@@ -11,7 +11,7 @@ Any text editor will work really but there are some tools that make it easier
 
 # Branches
 
-There are two main branches, '[master](https://github.com/animate1978/MB-Lab/tree/master)' and '[Dev](https://github.com/animate1978/MB-Lab/tree/Dev)'.
+There are two main branches, '[master](https://github.com/animate1978/MB-Lab/tree/master)' and '[Developmental](https://github.com/animate1978/MB-Lab/tree/Developmental)'.
 
 The 'master' branch is meant to be the release version of MB-Lab.
 
