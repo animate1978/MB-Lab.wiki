@@ -1,6 +1,23 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 11/06/19
+
+It has been far too long for development updates!! My apologies.
+
+Version 1.7.7 is being developed largely by volunteers this time, which in my opinion is awesome and what I was hoping for. These amazing developers have come up with some really cool things and have fixed some bugs that were badly needed.
+
+First off is the addition of the Hair Engine. Particle hair has been a long sought feature by users of MB-Lab and it has finally arrived, brought to you by Noizirom. This is a very rapidly evolving feature right now so it is not considered stable but it is functional.
+
+The Proxy Engine also has been improved, one of the new key features is that there is better support for assets or mesh that are in real close proximity of the MB-Lab character, such as stockings, socks, underwear etc...
+
+The Muscle system has been fixed, there has been some bugs since version 1.7.0. One thing that happened was the loss of constraint data in the blend file, somehow this was lost during the conversion from Blender 2.79 to 2.80. There were also some mismatches in rotation that required some changes using a script to precisely align them. All these issues have been fixed.
+
+Remember all changes so far are in the Developmental branch of MB-Lab.
+
+
+***
+
 # 10/13/19
 
 **MB-Lab 1.7.6**
