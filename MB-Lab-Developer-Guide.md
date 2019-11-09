@@ -11,11 +11,13 @@ Any text editor will work really but there are some tools that make it easier
 
 # Branches
 
-There are two main branches, '[master](https://github.com/animate1978/MB-Lab/tree/master)' and '[Developmental](https://github.com/animate1978/MB-Lab/tree/Developmental)'.
+There are two main branches, '[master](https://github.com/animate1978/MB-Lab/tree/master)' and '[dev](https://github.com/animate1978/MB-Lab/tree/dev)'.
 
 The 'master' branch is meant to be the release version of MB-Lab.
 
-The **Developmental** branch is the working developmental version of MB-Lab and is not meant for production use, it can contain buggy or incomplete code. The **Developmental** branch is also updated quite frequently as opposed to the **master** branch, this is to keep other developers in the loop with current code. If you do develop for MB-Lab make sure you push to the **Developmental** branch of MB-Lab.
+The **dev** branch is the working developmental version of MB-Lab and is not meant for production use, it can contain buggy or incomplete code.
+
+We are going to adopt the git-flow development method, which git is well suited for. The current development method is more trunk based. More to come
 
 # MB-Lab Developer Tools
 
