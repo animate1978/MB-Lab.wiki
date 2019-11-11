@@ -1,3 +1,7 @@
+# Baking to Texture
+
+This was an idea that was on the project list before. There is demand to look at this again.
+
 # NEW Mesh Project
 
 This has been in the works for about a week as of this writing (08/20/19), this is an attempt to build the required JSON files needed to generate a new character for MB-Lab. So far vertice and vertex groups have been successfully tested. 
