@@ -1,6 +1,18 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 11/15/19
 
+Right now there is work trying to fix this issue related to the IK rigs of MB-Lab
+
+https://github.com/animate1978/MB-Lab/issues/166
+
+I am thinking about making a release branch soon, going with the git flow workflow method. I think that the changes and new features that have been made over the past month qualify as a new release. That is once this IK bug gets fixed.
+
+The documents are getting updated too, that is one of my jobs for this release :)
+
+
+
+***
 # 11/06/19
 
 It has been far too long for development updates!! My apologies.
