@@ -1,3 +1,3 @@
 The official documentation is available here
 
-https://mb-lab.readthedocs.io/en/latest/index.html
+https://mb-lab-docs.readthedocs.io/en/latest/
