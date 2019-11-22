@@ -1,5 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 11/22/19
+
+So the Developmental version is nearing release, I will be making a release branch soon.
+
+One of the changes is that unfortunately MB-Lab would require Blender 2.81 to function. This comes after many days of thinking about it but the problem lies in the changes to the shader nodes and backwards compatibility with Blender 2.80. It is generally ill advised to open up files from latest version of software in older ones but there is not MUCH different, however the changes break the iris shader nodes, specifically the Mapping Nodes. So this forces an upgrade to use MB-Lab 1.7.7...
+
+
+
+***
+
 # 11/15/19
 
 Right now there is work trying to fix this issue related to the IK rigs of MB-Lab
