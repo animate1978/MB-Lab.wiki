@@ -1,5 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 11/27/19
+
+THIS IS IMPORTANT
+
+As of right now there is an issue that if you download a ZIP file of the dev branch, that the binary files will not be included. This includes the texture maps! This is because of the switch to Large File Storage. This is causing a huge headache on my end and is forcing me to find a web host (finally) where the releases will be stored and downloaded from.
+
+There will be more on this later. For now stick with the 1.7.6 version until further notice.
+
+***
+
 # 11/22/19
 
 So the Developmental version is nearing release, I will be making a release branch soon.
