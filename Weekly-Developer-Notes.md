@@ -1,5 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 12/05/19
+
+Very soon I will be opening up the doors to the website www.mblab.dev
+
+This is where 1.7.7 SHOULD be downloaded from, although I will be providing a ZIP on GitHub as well. Due to the Large File Storage "issue" it is NOT RECOMMENDED to download a clone of the "dev" branch. At least until the LFS issue is cleared up. The reason it is taking so long is because I am reading docs on how to deal with this successfully so that the repository does not have problems.
+
+This all should be resolved within the next few days.
+
+***
+
 # 11/27/19
 
 THIS IS IMPORTANT
