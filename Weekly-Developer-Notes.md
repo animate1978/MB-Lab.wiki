@@ -1,5 +1,16 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+
+# 12/24/19
+
+Merry Christmas!
+
+Developments will be paused for a week or so as we take time to be with our families and friends. Of course this means that this probably won't happen but that is the plan! I will be making some video tech demos, or at least trying to, as well as update the gallery more with features and such. The website has been a success, even with all the packaging issues (forgot to add the Face Rig).
+
+For now enjoy the holidays!
+
+***
+
 # 12/05/19
 
 Very soon I will be opening up the doors to the website www.mblab.dev
