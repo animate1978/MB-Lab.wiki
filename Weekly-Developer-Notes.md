@@ -1,5 +1,20 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 01/10/2020
+
+Happy New Year! A bit late but... anyways. Development has been slow but steady. There has been improvements in the skin shader, the shader will now be using the Principled BSDF node, yet again but this time I actually kinda know what I am doing, as opposed to the last time I tried using the shader node I had a million maps for things that I did not need. This time I am using the same shader network just deleted the SSS nodes as well as the Glossy nodes, rearranged the network a little and then started to paint the maps.
+
+* There will be edited albedo maps, this is without the scalp fuzz that has been present in the texture map since the beginning.
+
+* The Oil maps are completely redone.
+
+* The Thickness map is now removed.
+
+* The bump map will now be a 4K map. With compression and set to gray scale, the file size is around 2 MB which is not too bad really.
+
+There has been some code changes. Now there will NOT be the option to use poses or animation if you are using an IK based rig. This has been something that has confused users for so long but I had no idea how to fix it. Thanks to a user / developer this is now fixed and they will not be visible in the MB-Lab tab. Really simple fix too, kind of shameful I didn't notice.
+
+This weekend I will be pushing my commits to GitHub.
 
 # 12/24/19
 
