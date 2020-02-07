@@ -1,5 +1,16 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+
+# 02/07/2020
+
+A new feature has been added to the dev branch, Morph Creator. This is a new tool that allows the creation of new morphs, the morphs are what you customize in MB-Lab such as the various body part dimensions, it is what makes MB-Lab so powerful.
+
+One of our new programmers, Teto, came up with this excellent tool that uses part of the script that was used for the Toon Girl exporting tests months ago, as well as the Latino addition. Well that code was refined, a GUI was added and made available for users and developers alike. What makes this so important is that this will make the process of developing new characters for MB-Lab so much easier, we have already proven that we can add new mesh to the project, there were just some key things missing and it was messy. Well now that process is streamlined so to speak.
+
+At this time the code was just added to the repository, very little testing has been done and documentation is being worked on as well. This will be available for MB-Lab 1.7.8. More to come on this in the very near future.
+
+***
+
 # 01/10/2020
 
 Happy New Year! A bit late but... anyways. Development has been slow but steady. There has been improvements in the skin shader, the shader will now be using the Principled BSDF node, yet again but this time I actually kinda know what I am doing, as opposed to the last time I tried using the shader node I had a million maps for things that I did not need. This time I am using the same shader network just deleted the SSS nodes as well as the Glossy nodes, rearranged the network a little and then started to paint the maps.
