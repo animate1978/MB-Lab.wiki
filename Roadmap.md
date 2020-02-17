@@ -4,7 +4,7 @@ WIP
 
 # NEW Mesh Project
 
-This has been in the works for about a week as of this writing (08/20/19), this is an attempt to build the required JSON files needed to generate a new character for MB-Lab. So far vertice and vertex groups have been successfully tested. 
+
 
 JSON required for basic implementation
 
@@ -19,9 +19,6 @@ JSON required for basic implementation
 # Reverse Engineering 
 
 This is a project that NEEDS to be reverse engineered in order for the group to continue development on base models and the associated data. It is quite a complex addon, using several scripts that call upon each other for this function or that. The JSON data is what needs to be decoded, as it contains the information that is key to developing new base models.
-
-Related -
-* JSON data restructure in talks (https://github.com/animate1978/MB-Lab/issues/14#issue-393587282)
 
 
 # Shader Project
