@@ -1,6 +1,6 @@
-# Baking to Texture
+# UDIM Texturing
 
-This was an idea that was on the project list before. There is demand to look at this again.
+WIP
 
 # NEW Mesh Project
 
