@@ -1,6 +1,14 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
 
+# 03/06/2020
+
+More work has been done to the morph and expression editing. Teto has an open issue documenting the process of development here https://github.com/animate1978/MB-Lab/issues/234
+
+Some minor edits to the humanoid library were made, one was the lights were removed finally, now that there is code that adds the lights via Python rather than Appending the object in. This makes the humanoid blend file totally devoted to mesh and armatures.
+
+Another change was the SSS Scale group node was replaced with a Vector Math node. Simplifies the file a bit.
+
 # 02/07/2020
 
 A new feature has been added to the dev branch, Morph Creator. This is a new tool that allows the creation of new morphs, the morphs are what you customize in MB-Lab such as the various body part dimensions, it is what makes MB-Lab so powerful.
