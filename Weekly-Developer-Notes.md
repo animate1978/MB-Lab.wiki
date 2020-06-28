@@ -1,5 +1,20 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 ***
+# 06/27/20
+
+It has been a LONG time since the Weekly Developer Notes has been updated. A LOT of personal issues came into play and I simply was unable to work on MB-Lab for a couple of months.
+
+Now that I am slowly getting back into the swing of things...
+
+* GUI Change!
+
+The GUI has been worked on for one, the changes are more compact. You can see examples here : https://github.com/animate1978/MB-Lab/issues/256#issuecomment-615434783
+
+* More editing tools
+
+I have not been able to test any of these new tools out but so far Teto has been working hard and steadily on making these tools available.
+
+https://github.com/animate1978/MB-Lab/issues/264
 
 # 03/06/2020
 
