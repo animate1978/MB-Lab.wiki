@@ -1,4 +1,15 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
+
+***
+/7/26/20
+
+Again it has been quite some time.
+
+MB-Lab 1.7.8 is nearing release. I have been testing out the new MB-Dev tools.
+
+So within the next week this new version will be available for download.
+
+
 ***
 # 06/27/20
 
