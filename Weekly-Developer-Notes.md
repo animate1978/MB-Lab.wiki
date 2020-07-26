@@ -1,7 +1,7 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 ***
-/7/26/20
+# 07/26/20
 
 Again it has been quite some time.
 
