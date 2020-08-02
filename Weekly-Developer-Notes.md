@@ -1,6 +1,55 @@
 Weekly developer notes will usually be posted during the weekends (FRI - SUN).
 
 ***
+# 08/02/20
+
+MB-Lab 1.7.8 has officially launched! With this release comes the following updates and bug fixes.
+
+Also note that the MB-Dev tools could have bugs that we have not encountered just yet!
+
+Feel free to clone the repository or visit [https://mblab.dev/](https://mblab.dev/) for a copy!
+
+# MB-Lab 1.7.8
+
+## Added
+
+- MB-Dev Character Development Framework introduced
+- Hair Engine now adds hair shaders to Cycles and EEVEE
+
+## Changed
+
+- MBLabSkin2 uses Principled BSDF yet again
+- Removed SSS scale group, replaced with Vector Math node
+- Bump map added, Thickness map removed
+- Modified skin oil maps
+- Eyelash shader now has bump and gloss
+- ExpressionEngine class now in it's own file
+- Blush map converted to grayscale
+- Modified Albedo maps
+- Bump maps now 4k resolution
+- Modified Freckle masks
+- Modified Material Engine
+- Changed lighting code
+- MB-Lab has new version numbering scheme. Last number for dev purposes
+- Sliders are now highlighted
+- GUI update
+- MBLab Pupil use Diffuse Node instead of Emission
+- SSS Radius changed to more accurate values
+- Freckles now include two colors
+
+## Bug Fixes
+
+- Poses don't show when user selects IK model
+- Preserve Phenotype random function code fix
+- Typo: Hands_Lenght, fixed in transformation and measurements JSON
+- Typo: Various names in transformation files fixed
+- Hair Dynamics bug fix for Nvidia GPU cards
+
+## Known Issues
+
+- MB-Dev tools may contain bugs that are unknown at this time
+
+***
 # 07/26/20
 
 Again it has been quite some time.
