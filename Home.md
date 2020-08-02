@@ -11,7 +11,7 @@ MB-Lab is an advanced addon that turns Blender in a powerful laboratory for huma
 
 MB-Lab is based off the now discontinued ManuelBastioniLAB. It has been developed by a community of programmers and artists to be used in the next generation of Blender.
 
-**MB-Lab 1.7.7** IS RELEASED
+**MB-Lab 1.7.9** IS RELEASED
 
 The lab is based on the 18 years experience gained during the realization of various 3d graphics projects and collects algorithms, prototypes and python scripts developed by Manuel Bastioni and donated to the world under Open Source license.
 
