@@ -29,7 +29,7 @@ https://github.com/animate1978/MBLAB_DevTools
 
 It is highly recommended to download daily builds of Blender (or build it yourself if that suits your workflow), this will hopefully ensure that MB-Lab will be "stable" with Blender as it continues to be developed.
 
-## Blender 2.80 Beta Daily Builds
+## Blender 2.90+ Beta Daily Builds
 
 https://builder.blender.org/download/
 
