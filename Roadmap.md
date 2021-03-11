@@ -1,10 +1,4 @@
-# UDIM Texturing
-
-WIP
-
 # NEW Mesh Project
-
-
 
 JSON required for basic implementation
 
