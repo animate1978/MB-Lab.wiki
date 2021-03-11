@@ -6,13 +6,16 @@ JSON required for basic implementation
 * Vertex Groups - _Complete_
 * Polygons - _Complete_
 * Bounding Box
-* Joints
+* Joints - _Nearly Complete_
 * Morphs
 * Expressions
+* New Skeleton
 
 # Reverse Engineering 
 
 This is a project that NEEDS to be reverse engineered in order for the group to continue development on base models and the associated data. It is quite a complex addon, using several scripts that call upon each other for this function or that. The JSON data is what needs to be decoded, as it contains the information that is key to developing new base models.
+
+Much of this has been decoded now by Teto, the developer that added the MB-Dev portion to MB-Lab.
 
 
 # Shader Project
