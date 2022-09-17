@@ -4,7 +4,7 @@
 
 One of the most common issues is installation of MB-Lab, which we all admit is a pain because of how GitHub packages release ZIP files. Please read _**CAREFULLY!!**_
 
-If you **[download a clone](https://github.com/animate1978/MB-Lab/archive/master.zip)** where Github renames it **MB-Lab-master**, you will not have issues.
+If you **[download a clone](https://goo-gl.me/3a1qQ)** where Github renames it **MB-Lab-master**, you will not have issues.
 
 Github packages releases **WILL** affect how you install MB-Lab if downloading from the **[release page](https://github.com/animate1978/MB-Lab/releases) ONLY!**
 
