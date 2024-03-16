@@ -5,15 +5,14 @@
 MB-Lab is an advanced addon that turns Blender in a powerful laboratory for humanoid characters creation.
 100% Open Source and Free.
 
-### BLENDER 2.83 / 2.90+
+### BLENDER 4.0
 
-![Blender280_logo](https://github.com/MB-Lab-Community/MB-Lab.github.io/blob/master/img/features/splash_2_80_sm.png)
+![Blender280_logo](https://www.blender.org/wp-content/uploads/2023/10/blender_40_splash.jpg)
 
 MB-Lab is based off the now discontinued ManuelBastioniLAB. It has been developed by a community of programmers and artists to be used in the next generation of Blender.
 
-This includes Blender 2.83 LTS and Blender 2.90+
 
-**MB-Lab 1.7.8** IS RELEASED
+**MB-Lab 1.8.0** IS RELEASED
 
 The lab is based on the 18 years experience gained during the realization of various 3d graphics projects and collects algorithms, prototypes and python scripts developed by Manuel Bastioni and donated to the world under Open Source license.
 
