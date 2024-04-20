@@ -53,8 +53,3 @@ Manuel Bastioni's work in MakeHuman and ManuelBastioniLAB is a legacy that very 
 * X-Muscle System with ManuelBastioni Lab Blender - https://www.youtube.com/watch?v=owJdh0cSn6A
 * Female Anime Expressions - https://www.youtube.com/watch?v=gp-6Gu9x89Q
 * Face Rig Demo - https://www.youtube.com/watch?v=OYIDyZkFAt0
-
-# Websites
-
-* http://manuelbastionilab.wikia.com/wiki/ManuelbastioniLAB_Wiki
-* http://www.albertodetena.com/?p=346
